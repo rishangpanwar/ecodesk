@@ -1,27 +1,27 @@
 {
-  "site_url": "https://ecodesk.online",
+  "site_url": "https://ecodesk.vercel.app",
   "mode": "local (D:\\project seo\\project\\dist)",
   "sitemap_urls": [
-    "https://ecodesk.online/",
-    "https://ecodesk.online/categories/desk-organization/",
-    "https://ecodesk.online/categories/desk-mats-pads/",
-    "https://ecodesk.online/categories/eco-stationery/",
-    "https://ecodesk.online/products/bamboo-multi-tier-organizer/",
-    "https://ecodesk.online/products/wheat-straw-pen-stand/",
-    "https://ecodesk.online/products/recycled-felt-desk-tray/",
-    "https://ecodesk.online/products/bamboo-cable-management-box/",
-    "https://ecodesk.online/products/natural-cork-desk-mat/",
-    "https://ecodesk.online/products/recycled-wool-felt-desk-pad/",
-    "https://ecodesk.online/products/cork-mouse-pad/",
-    "https://ecodesk.online/products/cork-wrist-rest/",
-    "https://ecodesk.online/products/recycled-paper-a5-notebook/",
-    "https://ecodesk.online/products/plantable-seed-ink-pens/",
-    "https://ecodesk.online/products/recycled-kraft-sticky-notes/",
-    "https://ecodesk.online/products/coconut-shell-desk-bowl/",
-    "https://ecodesk.online/guides/",
-    "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
-    "https://ecodesk.online/guides/eco-friendly-notebooks-for-college-students/",
-    "https://ecodesk.online/about/"
+    "https://ecodesk.vercel.app/",
+    "https://ecodesk.vercel.app/categories/desk-organization/",
+    "https://ecodesk.vercel.app/categories/desk-mats-pads/",
+    "https://ecodesk.vercel.app/categories/eco-stationery/",
+    "https://ecodesk.vercel.app/products/bamboo-multi-tier-organizer/",
+    "https://ecodesk.vercel.app/products/wheat-straw-pen-stand/",
+    "https://ecodesk.vercel.app/products/recycled-felt-desk-tray/",
+    "https://ecodesk.vercel.app/products/bamboo-cable-management-box/",
+    "https://ecodesk.vercel.app/products/natural-cork-desk-mat/",
+    "https://ecodesk.vercel.app/products/recycled-wool-felt-desk-pad/",
+    "https://ecodesk.vercel.app/products/cork-mouse-pad/",
+    "https://ecodesk.vercel.app/products/cork-wrist-rest/",
+    "https://ecodesk.vercel.app/products/recycled-paper-a5-notebook/",
+    "https://ecodesk.vercel.app/products/plantable-seed-ink-pens/",
+    "https://ecodesk.vercel.app/products/recycled-kraft-sticky-notes/",
+    "https://ecodesk.vercel.app/products/coconut-shell-desk-bowl/",
+    "https://ecodesk.vercel.app/guides/",
+    "https://ecodesk.vercel.app/guides/bamboo-vs-cork-desk-materials/",
+    "https://ecodesk.vercel.app/guides/eco-friendly-notebooks-for-college-students/",
+    "https://ecodesk.vercel.app/about/"
   ],
   "before": {
     "crawled": 36,
@@ -29,277 +29,277 @@
     "parameter_urls": 14,
     "duplicate_groups": [
       [
-        "https://ecodesk.online/categories/desk-mats-pads/",
-        "https://ecodesk.online/categories/desk-mats-pads/?filter_material=cork",
-        "https://ecodesk.online/categories/desk-mats-pads/?filter_material=wool-felt",
-        "https://ecodesk.online/categories/desk-mats-pads/?sort=price_asc",
-        "https://ecodesk.online/categories/desk-mats-pads/?sort=price_desc"
+        "https://ecodesk.vercel.app/categories/desk-mats-pads/",
+        "https://ecodesk.vercel.app/categories/desk-mats-pads/?filter_material=cork",
+        "https://ecodesk.vercel.app/categories/desk-mats-pads/?filter_material=wool-felt",
+        "https://ecodesk.vercel.app/categories/desk-mats-pads/?sort=price_asc",
+        "https://ecodesk.vercel.app/categories/desk-mats-pads/?sort=price_desc"
       ],
       [
-        "https://ecodesk.online/categories/desk-organization/",
-        "https://ecodesk.online/categories/desk-organization/?filter_material=bamboo",
-        "https://ecodesk.online/categories/desk-organization/?filter_material=recycled-felt",
-        "https://ecodesk.online/categories/desk-organization/?filter_material=wheat-straw",
-        "https://ecodesk.online/categories/desk-organization/?sort=price_asc",
-        "https://ecodesk.online/categories/desk-organization/?sort=price_desc"
+        "https://ecodesk.vercel.app/categories/desk-organization/",
+        "https://ecodesk.vercel.app/categories/desk-organization/?filter_material=bamboo",
+        "https://ecodesk.vercel.app/categories/desk-organization/?filter_material=recycled-felt",
+        "https://ecodesk.vercel.app/categories/desk-organization/?filter_material=wheat-straw",
+        "https://ecodesk.vercel.app/categories/desk-organization/?sort=price_asc",
+        "https://ecodesk.vercel.app/categories/desk-organization/?sort=price_desc"
       ],
       [
-        "https://ecodesk.online/categories/eco-stationery/",
-        "https://ecodesk.online/categories/eco-stationery/?filter_material=coconut-shell",
-        "https://ecodesk.online/categories/eco-stationery/?filter_material=paper-seed",
-        "https://ecodesk.online/categories/eco-stationery/?filter_material=recycled-paper",
-        "https://ecodesk.online/categories/eco-stationery/?sort=price_asc",
-        "https://ecodesk.online/categories/eco-stationery/?sort=price_desc"
+        "https://ecodesk.vercel.app/categories/eco-stationery/",
+        "https://ecodesk.vercel.app/categories/eco-stationery/?filter_material=coconut-shell",
+        "https://ecodesk.vercel.app/categories/eco-stationery/?filter_material=paper-seed",
+        "https://ecodesk.vercel.app/categories/eco-stationery/?filter_material=recycled-paper",
+        "https://ecodesk.vercel.app/categories/eco-stationery/?sort=price_asc",
+        "https://ecodesk.vercel.app/categories/eco-stationery/?sort=price_desc"
       ]
     ],
     "rows": [
       {
-        "url": "https://ecodesk.online/",
+        "url": "https://ecodesk.vercel.app/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 0
       },
       {
-        "url": "https://ecodesk.online/about/",
+        "url": "https://ecodesk.vercel.app/about/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/catalogue/",
+        "url": "https://ecodesk.vercel.app/catalogue/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/categories/desk-mats-pads/",
+        "url": "https://ecodesk.vercel.app/categories/desk-mats-pads/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/categories/desk-mats-pads/?filter_material=cork",
+        "url": "https://ecodesk.vercel.app/categories/desk-mats-pads/?filter_material=cork",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 2
       },
       {
-        "url": "https://ecodesk.online/categories/desk-mats-pads/?filter_material=wool-felt",
+        "url": "https://ecodesk.vercel.app/categories/desk-mats-pads/?filter_material=wool-felt",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 2
       },
       {
-        "url": "https://ecodesk.online/categories/desk-mats-pads/?sort=price_asc",
+        "url": "https://ecodesk.vercel.app/categories/desk-mats-pads/?sort=price_asc",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 2
       },
       {
-        "url": "https://ecodesk.online/categories/desk-mats-pads/?sort=price_desc",
+        "url": "https://ecodesk.vercel.app/categories/desk-mats-pads/?sort=price_desc",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 2
       },
       {
-        "url": "https://ecodesk.online/categories/desk-organization/",
+        "url": "https://ecodesk.vercel.app/categories/desk-organization/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/categories/desk-organization/?filter_material=bamboo",
+        "url": "https://ecodesk.vercel.app/categories/desk-organization/?filter_material=bamboo",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 2
       },
       {
-        "url": "https://ecodesk.online/categories/desk-organization/?filter_material=recycled-felt",
+        "url": "https://ecodesk.vercel.app/categories/desk-organization/?filter_material=recycled-felt",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 2
       },
       {
-        "url": "https://ecodesk.online/categories/desk-organization/?filter_material=wheat-straw",
+        "url": "https://ecodesk.vercel.app/categories/desk-organization/?filter_material=wheat-straw",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 2
       },
       {
-        "url": "https://ecodesk.online/categories/desk-organization/?sort=price_asc",
+        "url": "https://ecodesk.vercel.app/categories/desk-organization/?sort=price_asc",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 2
       },
       {
-        "url": "https://ecodesk.online/categories/desk-organization/?sort=price_desc",
+        "url": "https://ecodesk.vercel.app/categories/desk-organization/?sort=price_desc",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 2
       },
       {
-        "url": "https://ecodesk.online/categories/eco-stationery/",
+        "url": "https://ecodesk.vercel.app/categories/eco-stationery/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/categories/eco-stationery/?filter_material=coconut-shell",
+        "url": "https://ecodesk.vercel.app/categories/eco-stationery/?filter_material=coconut-shell",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 2
       },
       {
-        "url": "https://ecodesk.online/categories/eco-stationery/?filter_material=paper-seed",
+        "url": "https://ecodesk.vercel.app/categories/eco-stationery/?filter_material=paper-seed",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 2
       },
       {
-        "url": "https://ecodesk.online/categories/eco-stationery/?filter_material=recycled-paper",
+        "url": "https://ecodesk.vercel.app/categories/eco-stationery/?filter_material=recycled-paper",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 2
       },
       {
-        "url": "https://ecodesk.online/categories/eco-stationery/?sort=price_asc",
+        "url": "https://ecodesk.vercel.app/categories/eco-stationery/?sort=price_asc",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 2
       },
       {
-        "url": "https://ecodesk.online/categories/eco-stationery/?sort=price_desc",
+        "url": "https://ecodesk.vercel.app/categories/eco-stationery/?sort=price_desc",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 2
       },
       {
-        "url": "https://ecodesk.online/guides/",
+        "url": "https://ecodesk.vercel.app/guides/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+        "url": "https://ecodesk.vercel.app/guides/bamboo-vs-cork-desk-materials/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/guides/eco-friendly-notebooks-for-college-students/",
+        "url": "https://ecodesk.vercel.app/guides/eco-friendly-notebooks-for-college-students/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/bamboo-cable-management-box/",
+        "url": "https://ecodesk.vercel.app/products/bamboo-cable-management-box/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/bamboo-multi-tier-organizer/",
+        "url": "https://ecodesk.vercel.app/products/bamboo-multi-tier-organizer/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/coconut-shell-desk-bowl/",
+        "url": "https://ecodesk.vercel.app/products/coconut-shell-desk-bowl/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/cork-mouse-pad/",
+        "url": "https://ecodesk.vercel.app/products/cork-mouse-pad/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 2
       },
       {
-        "url": "https://ecodesk.online/products/cork-wrist-rest/",
+        "url": "https://ecodesk.vercel.app/products/cork-wrist-rest/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/natural-cork-desk-mat/",
+        "url": "https://ecodesk.vercel.app/products/natural-cork-desk-mat/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/plantable-seed-ink-pens/",
+        "url": "https://ecodesk.vercel.app/products/plantable-seed-ink-pens/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/recycled-felt-desk-tray/",
+        "url": "https://ecodesk.vercel.app/products/recycled-felt-desk-tray/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 2
       },
       {
-        "url": "https://ecodesk.online/products/recycled-kraft-sticky-notes/",
+        "url": "https://ecodesk.vercel.app/products/recycled-kraft-sticky-notes/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/recycled-paper-a5-notebook/",
+        "url": "https://ecodesk.vercel.app/products/recycled-paper-a5-notebook/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/recycled-wool-felt-desk-pad/",
+        "url": "https://ecodesk.vercel.app/products/recycled-wool-felt-desk-pad/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/wheat-straw-pen-stand/",
+        "url": "https://ecodesk.vercel.app/products/wheat-straw-pen-stand/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/project/",
+        "url": "https://ecodesk.vercel.app/project/",
         "status": 200,
         "indexable": true,
         "reason": "no controls applied",
@@ -311,172 +311,172 @@
     "crawled": 22,
     "indexable": 20,
     "blocked": {
-      "https://ecodesk.online/categories/desk-organization/?filter_material=bamboo": "/*?*material=",
-      "https://ecodesk.online/categories/desk-organization/?filter_material=wheat-straw": "/*?*material=",
-      "https://ecodesk.online/categories/desk-organization/?filter_material=recycled-felt": "/*?*material=",
-      "https://ecodesk.online/categories/desk-organization/?sort=price_asc": "/*?*sort=",
-      "https://ecodesk.online/categories/desk-organization/?sort=price_desc": "/*?*sort=",
-      "https://ecodesk.online/categories/desk-mats-pads/?filter_material=cork": "/*?*material=",
-      "https://ecodesk.online/categories/desk-mats-pads/?filter_material=wool-felt": "/*?*material=",
-      "https://ecodesk.online/categories/desk-mats-pads/?sort=price_asc": "/*?*sort=",
-      "https://ecodesk.online/categories/desk-mats-pads/?sort=price_desc": "/*?*sort=",
-      "https://ecodesk.online/categories/eco-stationery/?filter_material=recycled-paper": "/*?*material=",
-      "https://ecodesk.online/categories/eco-stationery/?filter_material=paper-seed": "/*?*material=",
-      "https://ecodesk.online/categories/eco-stationery/?filter_material=coconut-shell": "/*?*material=",
-      "https://ecodesk.online/categories/eco-stationery/?sort=price_asc": "/*?*sort=",
-      "https://ecodesk.online/categories/eco-stationery/?sort=price_desc": "/*?*sort="
+      "https://ecodesk.vercel.app/categories/desk-organization/?filter_material=bamboo": "/*?*material=",
+      "https://ecodesk.vercel.app/categories/desk-organization/?filter_material=wheat-straw": "/*?*material=",
+      "https://ecodesk.vercel.app/categories/desk-organization/?filter_material=recycled-felt": "/*?*material=",
+      "https://ecodesk.vercel.app/categories/desk-organization/?sort=price_asc": "/*?*sort=",
+      "https://ecodesk.vercel.app/categories/desk-organization/?sort=price_desc": "/*?*sort=",
+      "https://ecodesk.vercel.app/categories/desk-mats-pads/?filter_material=cork": "/*?*material=",
+      "https://ecodesk.vercel.app/categories/desk-mats-pads/?filter_material=wool-felt": "/*?*material=",
+      "https://ecodesk.vercel.app/categories/desk-mats-pads/?sort=price_asc": "/*?*sort=",
+      "https://ecodesk.vercel.app/categories/desk-mats-pads/?sort=price_desc": "/*?*sort=",
+      "https://ecodesk.vercel.app/categories/eco-stationery/?filter_material=recycled-paper": "/*?*material=",
+      "https://ecodesk.vercel.app/categories/eco-stationery/?filter_material=paper-seed": "/*?*material=",
+      "https://ecodesk.vercel.app/categories/eco-stationery/?filter_material=coconut-shell": "/*?*material=",
+      "https://ecodesk.vercel.app/categories/eco-stationery/?sort=price_asc": "/*?*sort=",
+      "https://ecodesk.vercel.app/categories/eco-stationery/?sort=price_desc": "/*?*sort="
     },
     "duplicate_groups": [],
     "rows": [
       {
-        "url": "https://ecodesk.online/",
+        "url": "https://ecodesk.vercel.app/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 0
       },
       {
-        "url": "https://ecodesk.online/about/",
+        "url": "https://ecodesk.vercel.app/about/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/catalogue/",
+        "url": "https://ecodesk.vercel.app/catalogue/",
         "status": 200,
         "indexable": false,
         "reason": "meta robots noindex",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/categories/desk-mats-pads/",
+        "url": "https://ecodesk.vercel.app/categories/desk-mats-pads/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/categories/desk-organization/",
+        "url": "https://ecodesk.vercel.app/categories/desk-organization/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/categories/eco-stationery/",
+        "url": "https://ecodesk.vercel.app/categories/eco-stationery/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/guides/",
+        "url": "https://ecodesk.vercel.app/guides/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+        "url": "https://ecodesk.vercel.app/guides/bamboo-vs-cork-desk-materials/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/guides/eco-friendly-notebooks-for-college-students/",
+        "url": "https://ecodesk.vercel.app/guides/eco-friendly-notebooks-for-college-students/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/bamboo-cable-management-box/",
+        "url": "https://ecodesk.vercel.app/products/bamboo-cable-management-box/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/bamboo-multi-tier-organizer/",
+        "url": "https://ecodesk.vercel.app/products/bamboo-multi-tier-organizer/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/coconut-shell-desk-bowl/",
+        "url": "https://ecodesk.vercel.app/products/coconut-shell-desk-bowl/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/cork-mouse-pad/",
+        "url": "https://ecodesk.vercel.app/products/cork-mouse-pad/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 2
       },
       {
-        "url": "https://ecodesk.online/products/cork-wrist-rest/",
+        "url": "https://ecodesk.vercel.app/products/cork-wrist-rest/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/natural-cork-desk-mat/",
+        "url": "https://ecodesk.vercel.app/products/natural-cork-desk-mat/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/plantable-seed-ink-pens/",
+        "url": "https://ecodesk.vercel.app/products/plantable-seed-ink-pens/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/recycled-felt-desk-tray/",
+        "url": "https://ecodesk.vercel.app/products/recycled-felt-desk-tray/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 2
       },
       {
-        "url": "https://ecodesk.online/products/recycled-kraft-sticky-notes/",
+        "url": "https://ecodesk.vercel.app/products/recycled-kraft-sticky-notes/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/recycled-paper-a5-notebook/",
+        "url": "https://ecodesk.vercel.app/products/recycled-paper-a5-notebook/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/recycled-wool-felt-desk-pad/",
+        "url": "https://ecodesk.vercel.app/products/recycled-wool-felt-desk-pad/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/products/wheat-straw-pen-stand/",
+        "url": "https://ecodesk.vercel.app/products/wheat-straw-pen-stand/",
         "status": 200,
         "indexable": true,
         "reason": "indexable",
         "depth": 1
       },
       {
-        "url": "https://ecodesk.online/project/",
+        "url": "https://ecodesk.vercel.app/project/",
         "status": 200,
         "indexable": false,
         "reason": "meta robots noindex",
@@ -486,7 +486,7 @@
   },
   "pages": [
     {
-      "url": "https://ecodesk.online/",
+      "url": "https://ecodesk.vercel.app/",
       "title": "EcoDesk | Sustainable Desk Accessories & Workspace",
       "title_len": 50,
       "meta_len": 157,
@@ -504,12 +504,12 @@
       "flesch": 60.8,
       "internal_links_main": 17,
       "outbound_links": 0,
-      "kb": 24.7,
+      "kb": 25.0,
       "h2": 6,
       "h3": 16
     },
     {
-      "url": "https://ecodesk.online/guides/",
+      "url": "https://ecodesk.vercel.app/guides/",
       "title": "Sustainable Desk Buying Guides | EcoDesk",
       "title_len": 40,
       "meta_len": 127,
@@ -527,12 +527,12 @@
       "flesch": 48.9,
       "internal_links_main": 7,
       "outbound_links": 0,
-      "kb": 10.3,
+      "kb": 10.7,
       "h2": 5,
       "h3": 0
     },
     {
-      "url": "https://ecodesk.online/categories/desk-organization/",
+      "url": "https://ecodesk.vercel.app/categories/desk-organization/",
       "title": "Eco-Friendly Desk Organizers & Bamboo Storage | EcoDesk",
       "title_len": 55,
       "meta_len": 144,
@@ -550,12 +550,12 @@
       "flesch": 57.8,
       "internal_links_main": 13,
       "outbound_links": 0,
-      "kb": 16.4,
+      "kb": 16.8,
       "h2": 6,
       "h3": 4
     },
     {
-      "url": "https://ecodesk.online/categories/desk-mats-pads/",
+      "url": "https://ecodesk.vercel.app/categories/desk-mats-pads/",
       "title": "Natural Cork Desk Mats & Eco Desk Pads | EcoDesk",
       "title_len": 48,
       "meta_len": 145,
@@ -573,12 +573,12 @@
       "flesch": 66.7,
       "internal_links_main": 12,
       "outbound_links": 0,
-      "kb": 16.0,
+      "kb": 16.4,
       "h2": 7,
       "h3": 4
     },
     {
-      "url": "https://ecodesk.online/categories/eco-stationery/",
+      "url": "https://ecodesk.vercel.app/categories/eco-stationery/",
       "title": "Eco-Friendly Stationery Sets & Recycled Paper | EcoDesk",
       "title_len": 55,
       "meta_len": 148,
@@ -596,12 +596,12 @@
       "flesch": 60.3,
       "internal_links_main": 13,
       "outbound_links": 0,
-      "kb": 15.9,
+      "kb": 16.2,
       "h2": 6,
       "h3": 4
     },
     {
-      "url": "https://ecodesk.online/about/",
+      "url": "https://ecodesk.vercel.app/about/",
       "title": "About EcoDesk | Sustainable Desk Accessories Brand",
       "title_len": 50,
       "meta_len": 145,
@@ -619,12 +619,12 @@
       "flesch": 48.3,
       "internal_links_main": 5,
       "outbound_links": 0,
-      "kb": 11.5,
+      "kb": 11.9,
       "h2": 11,
       "h3": 0
     },
     {
-      "url": "https://ecodesk.online/products/bamboo-multi-tier-organizer/",
+      "url": "https://ecodesk.vercel.app/products/bamboo-multi-tier-organizer/",
       "title": "Bamboo Desk Organizer with Drawers | EcoDesk",
       "title_len": 44,
       "meta_len": 150,
@@ -642,12 +642,12 @@
       "flesch": 58.8,
       "internal_links_main": 6,
       "outbound_links": 0,
-      "kb": 18.0,
+      "kb": 18.4,
       "h2": 7,
       "h3": 4
     },
     {
-      "url": "https://ecodesk.online/products/bamboo-cable-management-box/",
+      "url": "https://ecodesk.vercel.app/products/bamboo-cable-management-box/",
       "title": "Bamboo Cable Management Box | Hide Power Strips | EcoDesk",
       "title_len": 57,
       "meta_len": 143,
@@ -665,12 +665,12 @@
       "flesch": 66.5,
       "internal_links_main": 6,
       "outbound_links": 0,
-      "kb": 17.5,
+      "kb": 17.9,
       "h2": 7,
       "h3": 4
     },
     {
-      "url": "https://ecodesk.online/products/natural-cork-desk-mat/",
+      "url": "https://ecodesk.vercel.app/products/natural-cork-desk-mat/",
       "title": "Cork Desk Pad: Large Dual-Sided Natural Cork Mat | EcoDesk",
       "title_len": 58,
       "meta_len": 158,
@@ -688,12 +688,12 @@
       "flesch": 64.2,
       "internal_links_main": 6,
       "outbound_links": 0,
-      "kb": 17.5,
+      "kb": 17.9,
       "h2": 7,
       "h3": 4
     },
     {
-      "url": "https://ecodesk.online/products/cork-wrist-rest/",
+      "url": "https://ecodesk.vercel.app/products/cork-wrist-rest/",
       "title": "Cork Wrist Rest for Keyboard | Natural Cork Bar | EcoDesk",
       "title_len": 57,
       "meta_len": 130,
@@ -711,12 +711,12 @@
       "flesch": 70.8,
       "internal_links_main": 6,
       "outbound_links": 0,
-      "kb": 16.6,
+      "kb": 17.0,
       "h2": 7,
       "h3": 4
     },
     {
-      "url": "https://ecodesk.online/products/recycled-paper-a5-notebook/",
+      "url": "https://ecodesk.vercel.app/products/recycled-paper-a5-notebook/",
       "title": "Recycled Paper Notebook A5 | Kraft Hardcover | EcoDesk",
       "title_len": 54,
       "meta_len": 145,
@@ -734,12 +734,12 @@
       "flesch": 60.9,
       "internal_links_main": 6,
       "outbound_links": 0,
-      "kb": 17.7,
+      "kb": 18.1,
       "h2": 7,
       "h3": 4
     },
     {
-      "url": "https://ecodesk.online/products/plantable-seed-ink-pens/",
+      "url": "https://ecodesk.vercel.app/products/plantable-seed-ink-pens/",
       "title": "Plantable Seed Pens (Pack of 5) | Eco Pens | EcoDesk",
       "title_len": 52,
       "meta_len": 156,
@@ -757,12 +757,12 @@
       "flesch": 61.5,
       "internal_links_main": 6,
       "outbound_links": 0,
-      "kb": 17.5,
+      "kb": 17.9,
       "h2": 7,
       "h3": 4
     },
     {
-      "url": "https://ecodesk.online/products/recycled-kraft-sticky-notes/",
+      "url": "https://ecodesk.vercel.app/products/recycled-kraft-sticky-notes/",
       "title": "Recycled Sticky Notes | Kraft Paper, 400 Sheets | EcoDesk",
       "title_len": 57,
       "meta_len": 121,
@@ -780,12 +780,12 @@
       "flesch": 58.0,
       "internal_links_main": 6,
       "outbound_links": 0,
-      "kb": 16.8,
+      "kb": 17.1,
       "h2": 7,
       "h3": 4
     },
     {
-      "url": "https://ecodesk.online/products/wheat-straw-pen-stand/",
+      "url": "https://ecodesk.vercel.app/products/wheat-straw-pen-stand/",
       "title": "Biodegradable Pen Holder | Wheat Straw Pen Stand | EcoDesk",
       "title_len": 58,
       "meta_len": 156,
@@ -803,12 +803,12 @@
       "flesch": 58.8,
       "internal_links_main": 6,
       "outbound_links": 0,
-      "kb": 17.8,
+      "kb": 18.2,
       "h2": 7,
       "h3": 4
     },
     {
-      "url": "https://ecodesk.online/products/recycled-wool-felt-desk-pad/",
+      "url": "https://ecodesk.vercel.app/products/recycled-wool-felt-desk-pad/",
       "title": "Wool Felt Desk Pad | Recycled Wool, Stitched Edges | EcoDesk",
       "title_len": 60,
       "meta_len": 141,
@@ -826,12 +826,12 @@
       "flesch": 63.7,
       "internal_links_main": 6,
       "outbound_links": 0,
-      "kb": 17.1,
+      "kb": 17.5,
       "h2": 7,
       "h3": 4
     },
     {
-      "url": "https://ecodesk.online/products/coconut-shell-desk-bowl/",
+      "url": "https://ecodesk.vercel.app/products/coconut-shell-desk-bowl/",
       "title": "Coconut Shell Bowl for Desk | Clip & Pin Dish | EcoDesk",
       "title_len": 55,
       "meta_len": 152,
@@ -849,12 +849,12 @@
       "flesch": 61.0,
       "internal_links_main": 6,
       "outbound_links": 0,
-      "kb": 16.7,
+      "kb": 17.1,
       "h2": 7,
       "h3": 4
     },
     {
-      "url": "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+      "url": "https://ecodesk.vercel.app/guides/bamboo-vs-cork-desk-materials/",
       "title": "Bamboo vs Cork Desk Organizers: Material Guide | EcoDesk",
       "title_len": 56,
       "meta_len": 152,
@@ -872,12 +872,12 @@
       "flesch": 56.9,
       "internal_links_main": 15,
       "outbound_links": 5,
-      "kb": 23.7,
+      "kb": 24.0,
       "h2": 13,
       "h3": 10
     },
     {
-      "url": "https://ecodesk.online/guides/eco-friendly-notebooks-for-college-students/",
+      "url": "https://ecodesk.vercel.app/guides/eco-friendly-notebooks-for-college-students/",
       "title": "Best Eco-Friendly Notebooks for College Students | EcoDesk",
       "title_len": 58,
       "meta_len": 157,
@@ -895,12 +895,12 @@
       "flesch": 59.2,
       "internal_links_main": 6,
       "outbound_links": 2,
-      "kb": 13.4,
+      "kb": 13.7,
       "h2": 10,
       "h3": 0
     },
     {
-      "url": "https://ecodesk.online/products/recycled-felt-desk-tray/",
+      "url": "https://ecodesk.vercel.app/products/recycled-felt-desk-tray/",
       "title": "Recycled Felt Desk Tray | Minimalist Valet Tray | EcoDesk",
       "title_len": 57,
       "meta_len": 141,
@@ -918,12 +918,12 @@
       "flesch": 61.3,
       "internal_links_main": 6,
       "outbound_links": 0,
-      "kb": 17.3,
+      "kb": 17.7,
       "h2": 7,
       "h3": 4
     },
     {
-      "url": "https://ecodesk.online/products/cork-mouse-pad/",
+      "url": "https://ecodesk.vercel.app/products/cork-mouse-pad/",
       "title": "Cork Mouse Pad | Natural, Rubber-Free | EcoDesk",
       "title_len": 47,
       "meta_len": 132,
@@ -941,14 +941,14 @@
       "flesch": 68.0,
       "internal_links_main": 6,
       "outbound_links": 0,
-      "kb": 16.7,
+      "kb": 17.1,
       "h2": 7,
       "h3": 4
     }
   ],
   "schema": [
     {
-      "url": "https://ecodesk.online/products/bamboo-multi-tier-organizer/",
+      "url": "https://ecodesk.vercel.app/products/bamboo-multi-tier-organizer/",
       "type": "Product",
       "name": "Bamboo Multi-Tier Desk Organizer with Drawers",
       "sku": "ECO-DSK-001",
@@ -957,7 +957,7 @@
       "availability": "InStock"
     },
     {
-      "url": "https://ecodesk.online/products/bamboo-cable-management-box/",
+      "url": "https://ecodesk.vercel.app/products/bamboo-cable-management-box/",
       "type": "Product",
       "name": "Solid Bamboo Cable Management Box",
       "sku": "ECO-DSK-004",
@@ -966,7 +966,7 @@
       "availability": "InStock"
     },
     {
-      "url": "https://ecodesk.online/products/natural-cork-desk-mat/",
+      "url": "https://ecodesk.vercel.app/products/natural-cork-desk-mat/",
       "type": "Product",
       "name": "Large Dual-Sided Natural Cork Desk Pad",
       "sku": "ECO-MAT-001",
@@ -975,7 +975,7 @@
       "availability": "InStock"
     },
     {
-      "url": "https://ecodesk.online/products/cork-wrist-rest/",
+      "url": "https://ecodesk.vercel.app/products/cork-wrist-rest/",
       "type": "Product",
       "name": "Natural Cork Keyboard Wrist Rest",
       "sku": "ECO-MAT-004",
@@ -984,7 +984,7 @@
       "availability": "InStock"
     },
     {
-      "url": "https://ecodesk.online/products/recycled-paper-a5-notebook/",
+      "url": "https://ecodesk.vercel.app/products/recycled-paper-a5-notebook/",
       "type": "Product",
       "name": "Recycled Paper Hardcover Notebook A5",
       "sku": "ECO-STN-001",
@@ -993,7 +993,7 @@
       "availability": "InStock"
     },
     {
-      "url": "https://ecodesk.online/products/plantable-seed-ink-pens/",
+      "url": "https://ecodesk.vercel.app/products/plantable-seed-ink-pens/",
       "type": "Product",
       "name": "Plantable Seed Ink Pens: 5 Pack",
       "sku": "ECO-STN-002",
@@ -1002,7 +1002,7 @@
       "availability": "OutOfStock"
     },
     {
-      "url": "https://ecodesk.online/products/recycled-kraft-sticky-notes/",
+      "url": "https://ecodesk.vercel.app/products/recycled-kraft-sticky-notes/",
       "type": "Product",
       "name": "Recycled Kraft Sticky Notes (400 Sheets)",
       "sku": "ECO-STN-003",
@@ -1011,7 +1011,7 @@
       "availability": "InStock"
     },
     {
-      "url": "https://ecodesk.online/products/wheat-straw-pen-stand/",
+      "url": "https://ecodesk.vercel.app/products/wheat-straw-pen-stand/",
       "type": "Product",
       "name": "Biodegradable Wheat Straw Pen Holder",
       "sku": "ECO-DSK-002",
@@ -1020,7 +1020,7 @@
       "availability": "InStock"
     },
     {
-      "url": "https://ecodesk.online/products/recycled-wool-felt-desk-pad/",
+      "url": "https://ecodesk.vercel.app/products/recycled-wool-felt-desk-pad/",
       "type": "Product",
       "name": "Recycled Wool Felt Desk Pad with Stitched Edges",
       "sku": "ECO-MAT-002",
@@ -1029,7 +1029,7 @@
       "availability": "InStock"
     },
     {
-      "url": "https://ecodesk.online/products/coconut-shell-desk-bowl/",
+      "url": "https://ecodesk.vercel.app/products/coconut-shell-desk-bowl/",
       "type": "Product",
       "name": "Coconut Shell Desk Bowl & Clip Dish",
       "sku": "ECO-STN-004",
@@ -1038,7 +1038,7 @@
       "availability": "InStock"
     },
     {
-      "url": "https://ecodesk.online/products/recycled-felt-desk-tray/",
+      "url": "https://ecodesk.vercel.app/products/recycled-felt-desk-tray/",
       "type": "Product",
       "name": "Recycled Felt Desk Valet Tray",
       "sku": "ECO-DSK-003",
@@ -1047,7 +1047,7 @@
       "availability": "InStock"
     },
     {
-      "url": "https://ecodesk.online/products/cork-mouse-pad/",
+      "url": "https://ecodesk.vercel.app/products/cork-mouse-pad/",
       "type": "Product",
       "name": "Natural Cork Mouse Pad",
       "sku": "ECO-MAT-003",
@@ -1058,7 +1058,7 @@
   ],
   "outbound": [
     {
-      "page": "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+      "page": "https://ecodesk.vercel.app/guides/bamboo-vs-cork-desk-materials/",
       "href": "https://en.wikipedia.org/wiki/Cork_(material)",
       "host": "en.wikipedia.org",
       "anchor": "cork as a material",
@@ -1070,7 +1070,7 @@
       "status": null
     },
     {
-      "page": "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+      "page": "https://ecodesk.vercel.app/guides/bamboo-vs-cork-desk-materials/",
       "href": "https://seonalabs.com",
       "host": "seonalabs.com",
       "anchor": "search engine optimisation practice",
@@ -1082,7 +1082,7 @@
       "status": null
     },
     {
-      "page": "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+      "page": "https://ecodesk.vercel.app/guides/bamboo-vs-cork-desk-materials/",
       "href": "https://en.wikipedia.org/wiki/Cork_(material)",
       "host": "en.wikipedia.org",
       "anchor": "Cork (material), Wikipedia",
@@ -1094,7 +1094,7 @@
       "status": null
     },
     {
-      "page": "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+      "page": "https://ecodesk.vercel.app/guides/bamboo-vs-cork-desk-materials/",
       "href": "https://en.wikipedia.org/wiki/Bamboo",
       "host": "en.wikipedia.org",
       "anchor": "Bamboo, Wikipedia",
@@ -1106,7 +1106,7 @@
       "status": null
     },
     {
-      "page": "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+      "page": "https://ecodesk.vercel.app/guides/bamboo-vs-cork-desk-materials/",
       "href": "https://www.bain.com/insights/sustainability-is-a-natural-part-of-indias-consumer-journey-not-a-marketing-ploy/",
       "host": "www.bain.com",
       "anchor": "Bain & Company: India consumer sustainability survey (April 2025)",
@@ -1118,7 +1118,7 @@
       "status": null
     },
     {
-      "page": "https://ecodesk.online/guides/eco-friendly-notebooks-for-college-students/",
+      "page": "https://ecodesk.vercel.app/guides/eco-friendly-notebooks-for-college-students/",
       "href": "https://en.wikipedia.org/wiki/Grammage",
       "host": "en.wikipedia.org",
       "anchor": "paper grammage and gsm",
@@ -1130,7 +1130,7 @@
       "status": null
     },
     {
-      "page": "https://ecodesk.online/guides/eco-friendly-notebooks-for-college-students/",
+      "page": "https://ecodesk.vercel.app/guides/eco-friendly-notebooks-for-college-students/",
       "href": "https://en.wikipedia.org/wiki/Grammage",
       "host": "en.wikipedia.org",
       "anchor": "Grammage, Wikipedia",
@@ -1143,13 +1143,13 @@
     }
   ],
   "outbound_check": {
-    "page": "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+    "page": "https://ecodesk.vercel.app/guides/bamboo-vs-cork-desk-materials/",
     "checks": [
       {
         "requirement": "Do-follow link to seonalabs.com in a body paragraph, 2-6 word anchor",
         "met": true,
         "evidence": {
-          "page": "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+          "page": "https://ecodesk.vercel.app/guides/bamboo-vs-cork-desk-materials/",
           "href": "https://seonalabs.com",
           "host": "seonalabs.com",
           "anchor": "search engine optimisation practice",
@@ -1165,7 +1165,7 @@
         "requirement": "Do-follow link to an authority source in a body paragraph, 2-6 word anchor",
         "met": true,
         "evidence": {
-          "page": "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+          "page": "https://ecodesk.vercel.app/guides/bamboo-vs-cork-desk-materials/",
           "href": "https://en.wikipedia.org/wiki/Cork_(material)",
           "host": "en.wikipedia.org",
           "anchor": "cork as a material",
@@ -1182,13 +1182,13 @@
   "redirects": [
     {
       "check": "Legacy URL",
-      "from": "https://ecodesk.online/sustainability/",
+      "from": "https://ecodesk.vercel.app/sustainability/",
       "hops": 1,
-      "chain": "301 https://ecodesk.online/about/",
-      "final": "https://ecodesk.online/about/"
+      "chain": "301 https://ecodesk.vercel.app/about/",
+      "final": "https://ecodesk.vercel.app/about/"
     }
   ],
-  "ga4_pages": 0,
+  "ga4_pages": 22,
   "robots_probes": [
     {
       "type": "Sort",
@@ -1255,90 +1255,80 @@
     {
       "severity": "info",
       "category": "Structured data",
-      "url": "https://ecodesk.online/products/bamboo-multi-tier-organizer/",
+      "url": "https://ecodesk.vercel.app/products/bamboo-multi-tier-organizer/",
       "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
     },
     {
       "severity": "info",
       "category": "Structured data",
-      "url": "https://ecodesk.online/products/bamboo-cable-management-box/",
+      "url": "https://ecodesk.vercel.app/products/bamboo-cable-management-box/",
       "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
     },
     {
       "severity": "info",
       "category": "Structured data",
-      "url": "https://ecodesk.online/products/natural-cork-desk-mat/",
+      "url": "https://ecodesk.vercel.app/products/natural-cork-desk-mat/",
       "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
     },
     {
       "severity": "info",
       "category": "Structured data",
-      "url": "https://ecodesk.online/products/cork-wrist-rest/",
+      "url": "https://ecodesk.vercel.app/products/cork-wrist-rest/",
       "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
     },
     {
       "severity": "info",
       "category": "Structured data",
-      "url": "https://ecodesk.online/products/recycled-paper-a5-notebook/",
+      "url": "https://ecodesk.vercel.app/products/recycled-paper-a5-notebook/",
       "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
     },
     {
       "severity": "info",
       "category": "Structured data",
-      "url": "https://ecodesk.online/products/plantable-seed-ink-pens/",
+      "url": "https://ecodesk.vercel.app/products/plantable-seed-ink-pens/",
       "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
     },
     {
       "severity": "info",
       "category": "Structured data",
-      "url": "https://ecodesk.online/products/recycled-kraft-sticky-notes/",
+      "url": "https://ecodesk.vercel.app/products/recycled-kraft-sticky-notes/",
       "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
     },
     {
       "severity": "info",
       "category": "Structured data",
-      "url": "https://ecodesk.online/products/wheat-straw-pen-stand/",
+      "url": "https://ecodesk.vercel.app/products/wheat-straw-pen-stand/",
       "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
     },
     {
       "severity": "info",
       "category": "Structured data",
-      "url": "https://ecodesk.online/products/recycled-wool-felt-desk-pad/",
+      "url": "https://ecodesk.vercel.app/products/recycled-wool-felt-desk-pad/",
       "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
     },
     {
       "severity": "info",
       "category": "Structured data",
-      "url": "https://ecodesk.online/products/coconut-shell-desk-bowl/",
+      "url": "https://ecodesk.vercel.app/products/coconut-shell-desk-bowl/",
       "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
     },
     {
       "severity": "info",
       "category": "Structured data",
-      "url": "https://ecodesk.online/products/recycled-felt-desk-tray/",
+      "url": "https://ecodesk.vercel.app/products/recycled-felt-desk-tray/",
       "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
     },
     {
       "severity": "info",
       "category": "Structured data",
-      "url": "https://ecodesk.online/products/cork-mouse-pad/",
+      "url": "https://ecodesk.vercel.app/products/cork-mouse-pad/",
       "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
-    },
-    {
-      "severity": "warning",
-      "category": "Analytics",
-      "url": "https://ecodesk.online/",
-      "message": "No GA4 tag (gtag.js with a G- Measurement ID) found on any page"
     }
   ],
   "counts": {
-    "info": 12,
-    "warning": 1
+    "info": 12
   },
   "by_category": {
-    "Analytics": {
-      "warning": 1
-    },
     "Structured data": {
       "info": 12
     }

@@ -85,6 +85,8 @@ class Fetcher:
         except urllib.error.HTTPError as err:
             loc = err.headers.get("Location") if err.code in (301, 302, 303, 307, 308) else None
             return err.code, err.read().decode("utf-8", "replace"), loc
+        except Exception as err:  # DNS, TLS (e.g. no certificate for www.*), timeout
+            return 0, f"request failed: {err}", None
 
     def _raw_local(self, url):
         path = urlparse(url).path
@@ -692,7 +694,9 @@ def audit(args):
     host = urlparse(site_url).netloc
     probes_redirect = []
     if args.live:
-        probes_redirect += [("HTTP -> HTTPS", f"http://{host}/"), ("www -> apex", f"https://www.{host}/")]
+        probes_redirect += [("HTTP -> HTTPS", f"http://{host}/")]
+        if host.count(".") == 1:  # www only exists on a registered domain, not on *.vercel.app
+            probes_redirect.append(("www -> apex", f"https://www.{host}/"))
     for src in sorted(fetcher.redirect_rules) if not args.live else []:
         probes_redirect.append(("Legacy URL", site_url + src))
     for label, src in probes_redirect + [("Legacy URL", site_url + p) for p in data["site"].get("redirects", {})]:

@@ -192,7 +192,8 @@ def build(out):
     blog = f"{domain}{blog_path}"
     pages = {p["url"][len(site):] or "/": p for p in A["pages"]}
     live = has(D.get("live_url"))
-    not_live = "not yet live on a public domain (26-11-2026)"
+    not_live = ("live, but this check has not been run on the live URL yet" if live
+                else "not yet live on a public domain (26-11-2026)")
     members = D["members"]
     by_enrol = {m["enrolment"]: m["name"] for m in members}
     R = Report()
@@ -388,7 +389,8 @@ def build(out):
     R.table(["Item", "Status / Value", "Figure No."], [
         ["GSC property type (Domain / URL prefix) and verification method (DNS / HTML)",
          f"{g['property']}, verified on {g['verified_on']}" if has(g["property"]) else
-         f"Domain property with DNS TXT verification in Cloudflare (planned). Not verified yet: the domain is {not_live}.", "–"],
+         ("URL-prefix property for the live URL, HTML-tag verification (site.gsc_verification). Not verified yet." if live else
+          f"Domain property with DNS TXT verification in Cloudflare (planned). Not verified yet: the domain is {not_live}."), "–"],
         ["Sitemap submitted (URL and status)", f"{g['sitemap_url']}: {g['sitemap_status']}" if has(g["sitemap_status"]) else
          f"Ready to submit: {domain}/sitemap.xml ({len(A['sitemap_urls'])} URLs; /sitemap_index.xml on WordPress). "
          "Submission follows verification.", "–"],
@@ -401,7 +403,7 @@ def build(out):
          "Tag implemented in the EcoDesk Core plugin (Tools → EcoDesk → Analytics) and the static build (--ga4-id). In a test "
          "build with a dummy ID, gtag.js appeared on every page and the audit reported 0 warnings. The real ID is added when the "
          "GA4 property is created at launch.", "–"],
-        ["Real-time report showing an active user", ga["realtime"] or f"Not possible yet: the Realtime report needs the live site ({not_live}).", "–"],
+        ["Real-time report showing an active user", ga["realtime"] or ("Not checked yet: needs the GA4 Measurement ID on the live site." if live else f"Not possible yet: the Realtime report needs the live site ({not_live})."), "–"],
         ["Custom event created (event name and trigger)",
          "**article_read**: reader scrolls past 75% of a guide; **outbound_link_click**: click on a link to another domain (both "
          "to be marked as key events). Also coded: filter_apply, variant_select, faq_open, search, with parameters for custom "
@@ -419,14 +421,16 @@ def build(out):
         R.p(D["gsc_interpretation"] or "[[Write the 80–120 word interpretation of the GSC data]]")
     else:
         R.table(["Date Range", "Impressions", "Clicks", "CTR (%)", "Average Position"],
-                [["No Search Console data yet (site not live, 26-11-2026)", "–", "–", "–", "–"]], [50, 30, 25, 30, 35])
+                [["No Search Console data yet (property just created)" if live else "No Search Console data yet (site not live, 26-11-2026)", "–", "–", "–", "–"]], [50, 30, 25, 30, 35])
         R.p("**Top queries (up to 5):**")
         R.table(["Query", "Impressions", "Clicks", "Average Position", "In Milestone I keyword list? (Y/N)"],
                 [["No queries recorded yet", "–", "–", "–", "–"]], [60, 25, 20, 30, 35])
-        R.p("There is no Search Console data to interpret yet. The site has not been launched on a verified public domain, so it "
-            "has earned no impressions or clicks, and we have not estimated any. What we can report is readiness: all 20 "
+        R.p(("There is no Search Console data to interpret yet. The site went live recently and Google needs a few days to "
+             "report impressions, so we have not estimated any. " if live else "There is no Search Console data to interpret yet. "
+             "The site has not been launched on a verified public domain, so it has earned no impressions or clicks, and we "
+             "have not estimated any. ") + "What we can report is readiness: all 20 "
             "canonical pages are indexable, listed in the sitemap and free of duplicate-content groups, and every page carries "
-            "one mapped keyword in its title, H1 and body. Once the site is live, we expect long-tail comparison and "
+            "one mapped keyword in its title, H1 and body. As data arrives, we expect long-tail comparison and "
             "informational queries such as \"bamboo vs cork desk organizer\" to gain impressions first, and competitive head "
             "terms such as \"sustainable desk accessories\" to take longer. We will report the first 28 days of real data.")
 
