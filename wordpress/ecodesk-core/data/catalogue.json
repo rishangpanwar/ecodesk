@@ -1,0 +1,2128 @@
+{
+  "site": {
+    "name": "EcoDesk",
+    "site_url": "https://ecodesk.online",
+    "locale": "en_IN",
+    "lang": "en-IN",
+    "currency": "INR",
+    "tagline": "Sustainable desk accessories, explained honestly.",
+    "notice": "Academic SEO prototype: transactions are disabled. Prices, stock and shipping details are indicative prototype assumptions, and nothing on this site can be bought.",
+    "authors": [
+      {
+        "name": "Rishang Panwar",
+        "role": "Website development & technical SEO"
+      },
+      {
+        "name": "Jenish Mandaliya",
+        "role": "Keyword research, analytics & testing"
+      }
+    ],
+    "organisation": "Vibgyor Tech (Group SEO-031), Bennett University",
+    "content_updated": "2026-11-24",
+    "ga4_id": "",
+    "gsc_verification": "",
+    "required_outbound": {
+      "page": "/guides/bamboo-vs-cork-desk-materials/",
+      "domains": [
+        "seonalabs.com"
+      ],
+      "authority": true
+    },
+    "redirects": {
+      "/sustainability/": "/about/"
+    }
+  },
+  "home": {
+    "title": "EcoDesk | Sustainable Desk Accessories & Workspace",
+    "h1": "Sustainable Desk Accessories for Workspaces",
+    "meta": "Sustainable desk accessories without the greenwash: bamboo desk organizers, natural cork desk mats and recycled paper stationery, with honest material notes.",
+    "keyword": "sustainable desk accessories",
+    "intro": [
+      "Honest, well-made essentials for students, remote workers and anyone who wants a calmer, lower-waste desk. Every product page tells you what the item is made of, how to look after it and what happens to it at the end of its life."
+    ],
+    "image": {
+      "file": "home-workspace.svg",
+      "alt": "EcoDesk sustainable desk accessories on a wooden desk: bamboo organizer, cork desk mat, recycled paper notebook and seed pens",
+      "w": 1200,
+      "h": 700
+    },
+    "why": [
+      [
+        "Material facts, not slogans",
+        "Each page lists the actual materials, binders and finishes, including the parts that are not compostable, so the sustainability claim can be checked."
+      ],
+      [
+        "Built for real desks",
+        "Products are chosen for everyday study and work: storage that clears clutter, surfaces that protect the desk, and stationery you will finish."
+      ],
+      [
+        "Care and end-of-life guidance",
+        "A lifecycle and care section on every product page shows how to make the item last and how to dispose of it responsibly."
+      ]
+    ],
+    "planned_collection": {
+      "name": "Ergonomic Tech Stands & Mounts",
+      "items": [
+        "Bamboo ergonomic laptop riser",
+        "Curved birch plywood monitor stand",
+        "Adjustable bamboo tablet & phone cradle",
+        "Recycled aluminium laptop stand"
+      ]
+    },
+    "needs": [
+      {
+        "title": "Setting up a home office",
+        "text": "Hide the cables, protect the desk and give everything a place.",
+        "persona": "Ananya, remote UX designer",
+        "products": [
+          "bamboo-multi-tier-organizer",
+          "bamboo-cable-management-box",
+          "natural-cork-desk-mat",
+          "cork-wrist-rest"
+        ]
+      },
+      {
+        "title": "Stocking up for the semester",
+        "text": "Affordable, low-waste stationery that lasts through lectures and exams.",
+        "persona": "Rohan, CS undergraduate",
+        "products": [
+          "recycled-paper-a5-notebook",
+          "plantable-seed-ink-pens",
+          "recycled-kraft-sticky-notes",
+          "wheat-straw-pen-stand"
+        ]
+      }
+    ]
+  },
+  "categories": [
+    {
+      "slug": "desk-organization",
+      "name": "Desk Organization",
+      "title": "Eco-Friendly Desk Organizers & Bamboo Storage | EcoDesk",
+      "h1": "Eco-Friendly Desk Organizers & Storage",
+      "meta": "Eco-friendly desk organizers in bamboo, wheat straw and recycled felt: drawer units, pen holders, cable boxes and trays that clear desk clutter.",
+      "keyword": "eco friendly desk organizer",
+      "image": {
+        "file": "bamboo-desk-organizer.svg",
+        "alt": "Eco friendly desk organizer made from bamboo holding pens, a notepad and a phone"
+      },
+      "intro": [
+        "A good desk organizer gives every small item a fixed place, so you spend less time searching and more time working. This collection focuses on organizers made from fast-renewing plant materials such as bamboo and wheat straw fibre rather than virgin plastic.",
+        "Use the filters to narrow the list by material, or sort by indicative price. Filtered views are for browsing only; the main collection page stays the single page we want search engines to show."
+      ],
+      "filters": {
+        "material": [
+          [
+            "bamboo",
+            "Bamboo"
+          ],
+          [
+            "wheat-straw",
+            "Wheat straw fibre"
+          ],
+          [
+            "recycled-felt",
+            "Recycled felt"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "h2": "How to choose an eco-friendly desk organizer",
+          "paragraphs": [
+            "Start with what actually sits on your desk. Count the pens, cables, sticky notes and small electronics you use every day, then pick an organizer with enough of the right kind of space rather than the most compartments."
+          ],
+          "bullets": [
+            "Material: solid or laminated bamboo is rigid and long-lasting; wheat straw composites are light and suit small items such as pens.",
+            "Finish: look for water-based or natural oil finishes and low-emission adhesives in laminated bamboo.",
+            "Footprint: measure the free space beside your monitor or laptop before choosing a multi-tier unit.",
+            "Repairability: plain, screw-free designs are easier to clean, refinish and keep for years."
+          ]
+        },
+        {
+          "h2": "Best eco friendly desk organizer for a home office",
+          "paragraphs": [
+            "For a full work-from-home setup, a multi-tier bamboo organizer with drawers handles the most items in the smallest footprint. If you only need to tidy pens and markers, a single pen stand is cheaper, lighter and uses far less material."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Are bamboo desk organizers durable?",
+          "Yes. Bamboo is a dense, stiff material that resists denting and warping when it is kept dry and finished properly. With normal indoor use and occasional dusting, a well-made bamboo organizer can last many years."
+        ],
+        [
+          "Is wheat straw plastic biodegradable?",
+          "It depends on the binder. Wheat straw fibre mixed with a PLA binder can break down in industrial composting facilities, but not reliably in a home compost heap. Fibre mixed with polypropylene is not biodegradable at all, so always check the binder."
+        ]
+      ],
+      "guide": "bamboo-vs-cork-desk-materials",
+      "planned": []
+    },
+    {
+      "slug": "desk-mats-pads",
+      "name": "Desk Mats & Pads",
+      "title": "Natural Cork Desk Mats & Eco Desk Pads | EcoDesk",
+      "h1": "Natural Cork Desk Mats & Surface Protection",
+      "meta": "Natural cork desk mats, cork mouse pads, wrist rests and recycled wool felt desk pads that protect your desk and make long work sessions quieter.",
+      "keyword": "natural cork desk mat",
+      "image": {
+        "file": "natural-cork-desk-mat.svg",
+        "alt": "Natural cork desk mat laid flat under a keyboard and wireless mouse on a wooden table"
+      },
+      "intro": [
+        "A desk mat protects the table, reduces keyboard noise and gives a mouse a consistent surface. Natural cork does all three without a synthetic rubber backing, and it is harvested from the bark of the cork oak without cutting the tree down.",
+        "The collection also includes a recycled wool felt desk pad for people who prefer a soft, textile surface, plus a cork mouse pad and wrist rest for smaller setups."
+      ],
+      "filters": {
+        "material": [
+          [
+            "cork",
+            "Natural cork"
+          ],
+          [
+            "wool-felt",
+            "Recycled wool felt"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "h2": "What to look for in a natural cork desk mat",
+          "bullets": [
+            "Size: a large 90 × 40 cm mat fits a full keyboard and mouse; a 60 × 30 cm mat suits laptops and small desks.",
+            "Thickness: 3 to 4 mm is a good balance between cushioning and a stable writing surface.",
+            "Water resistance: cork resists spills naturally, but wipe liquids up quickly and never soak the mat.",
+            "Edges: sealed or bound edges reduce crumbling at the corners over time."
+          ]
+        },
+        {
+          "h2": "Cork desk mat vs synthetic leather desk pad",
+          "paragraphs": [
+            "Synthetic leather (PU) pads look sleek but are plastic-coated textiles that crack and peel with age and cannot be composted. Cork has a warmer feel, natural grip and a lower-impact raw material, but it shows deep scratches more easily, so it suits people who are happy with a natural, slightly textured look."
+          ]
+        },
+        {
+          "h2": "Cork vs wool felt desk pad",
+          "paragraphs": [
+            "Cork is firmer, naturally water-resistant and better for writing on paper. Wool felt is softer and warmer to rest your arms on and absorbs more keyboard noise, but it stains more easily and needs vacuuming or brushing. Choose cork for mixed writing-and-typing desks and felt for typing-heavy setups."
+          ],
+          "links": [
+            [
+              "product",
+              "natural-cork-desk-mat",
+              "Dual-sided cork desk pad"
+            ],
+            [
+              "product",
+              "recycled-wool-felt-desk-pad",
+              "Recycled wool felt desk pad"
+            ]
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "How do you clean a natural cork desk pad?",
+          "Wipe it with a damp microfibre cloth and a drop of mild soap, then let it air dry flat. Do not soak cork in water or use harsh solvents, which can dry out the surface."
+        ],
+        [
+          "Does an optical mouse work on cork?",
+          "Yes. A smooth, fine-grain cork surface gives most optical and laser mice consistent tracking without a separate mouse pad."
+        ]
+      ],
+      "guide": "bamboo-vs-cork-desk-materials",
+      "planned": []
+    },
+    {
+      "slug": "eco-stationery",
+      "name": "Eco Stationery",
+      "title": "Eco-Friendly Stationery Sets & Recycled Paper | EcoDesk",
+      "h1": "Eco-Friendly Stationery Sets & Zero-Waste Supplies",
+      "meta": "Build an eco-friendly stationery set: recycled paper notebooks, kraft sticky notes, plantable seed pens and a coconut shell bowl for clips and pins.",
+      "keyword": "eco friendly stationery set",
+      "image": {
+        "file": "recycled-paper-a5-notebook.svg",
+        "alt": "Eco friendly stationery set with a recycled kraft paper notebook and plantable seed pens"
+      },
+      "intro": [
+        "Stationery is used up quickly, so small choices add up over a semester or a working year. This collection covers the items most people use daily: recycled paper notebooks and sticky notes, pens with paper barrels that can be planted after use, and a hand-finished coconut shell bowl for clips and pins.",
+        "Combine them as a simple eco friendly stationery set for yourself, a new student or a low-waste gift."
+      ],
+      "filters": {
+        "material": [
+          [
+            "recycled-paper",
+            "Recycled paper"
+          ],
+          [
+            "paper-seed",
+            "Paper & seeds"
+          ],
+          [
+            "coconut-shell",
+            "Coconut shell"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "h2": "Building an eco friendly stationery set",
+          "bullets": [
+            "Notebook: choose recycled paper with a stated post-consumer content and a paper weight of at least 70 gsm so ink does not show through.",
+            "Pens: paper-barrel pens cut plastic use, but the ink refill is still plastic, so remove it before planting or recycling the barrel.",
+            "Packaging: look for paper-only packaging without plastic shrink wrap."
+          ]
+        },
+        {
+          "h2": "Zero waste desk accessories for college students",
+          "paragraphs": [
+            "Students go through notebooks and pens faster than any other desk item. A refill-friendly routine, such as one recycled notebook per subject and a pack of seed pens per term, is an affordable way to cut plastic use without changing how you study."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Is recycled paper good for writing?",
+          "Yes. Modern recycled paper at 70 to 90 gsm is smooth enough for gel, ballpoint and pencil. It can be slightly less white than virgin paper, which many people find easier on the eyes."
+        ],
+        [
+          "Do plantable seed pens really grow?",
+          "The seeds can sprout if the capsule is planted shallowly in moist soil and kept in light. Germination is not guaranteed and depends on seed age, season and care."
+        ]
+      ],
+      "guide": "eco-friendly-notebooks-for-college-students",
+      "planned": []
+    }
+  ],
+  "products": [
+    {
+      "slug": "bamboo-multi-tier-organizer",
+      "sku": "ECO-DSK-001",
+      "category": "desk-organization",
+      "name": "Bamboo Multi-Tier Desk Organizer",
+      "h1": "Bamboo Multi-Tier Desk Organizer with Drawers",
+      "title": "Bamboo Desk Organizer with Drawers | EcoDesk",
+      "meta": "Multi-tier bamboo desk organizer with 3 sliding drawers, upright file slots and a phone groove. Plastic-free storage for home offices and study desks.",
+      "keyword": "bamboo desk organizer",
+      "material_key": "bamboo",
+      "material": "Laminated Moso bamboo with water-based lacquer",
+      "price": 1899,
+      "availability": "InStock",
+      "summary": "A three-drawer bamboo desk organizer that gathers pens, notes, cables and your phone into one compact unit beside the monitor.",
+      "image": {
+        "file": "bamboo-desk-organizer.svg",
+        "alt": "Three-tier bamboo desk organizer with pull-out drawers and a phone groove on a white desk"
+      },
+      "variants": {
+        "name": "Finish",
+        "param": "finish",
+        "options": [
+          [
+            "natural",
+            "Natural bamboo"
+          ],
+          [
+            "carbonised",
+            "Carbonised (darker) bamboo"
+          ]
+        ]
+      },
+      "description": [
+        "This organizer stacks storage vertically so it takes up roughly the space of an A4 sheet. The lower tier has three sliding drawers for sticky notes, clips and charging cables; the top tier has four upright slots for notebooks and files, a pen well and a groove that holds a phone upright while it charges.",
+        "Bamboo is a grass that regrows from its root system after harvesting, so it can be cut again in a few years without replanting. The panels are laminated strips finished with a water-based lacquer, which keeps the surface easy to wipe and avoids solvent-heavy coatings."
+      ],
+      "specs": [
+        [
+          "Material",
+          "Laminated Moso bamboo, water-based lacquer"
+        ],
+        [
+          "Dimensions (W × D × H)",
+          "32 × 20 × 24 cm"
+        ],
+        [
+          "Drawers",
+          "3 sliding drawers with finger pulls"
+        ],
+        [
+          "Top tier",
+          "4 upright file slots, pen well, phone groove"
+        ],
+        [
+          "Weight",
+          "Approx. 1.4 kg"
+        ],
+        [
+          "Assembly",
+          "None, arrives assembled"
+        ],
+        [
+          "SKU",
+          "ECO-DSK-001"
+        ]
+      ],
+      "use_cases": [
+        "Home office desks where cables, chargers and notes pile up beside the laptop.",
+        "Hostel or shared rooms that need vertical storage on a small study table.",
+        "Reception and front-desk counters that need a neat, natural-looking organizer."
+      ],
+      "lifecycle": [
+        "Raw material: bamboo regrows from the root after harvest without replanting.",
+        "Care: dust with a dry cloth; wipe spills immediately and avoid soaking or direct sunlight to prevent warping.",
+        "Refresh: light marks can be sanded gently and refinished with a food-safe oil.",
+        "End of life: reuse or donate first. Laminated bamboo contains adhesive, so it should go to general waste or wood recycling, not home compost."
+      ],
+      "faq": [
+        [
+          "Will the drawers fit sticky notes?",
+          "Yes. Each drawer is sized for standard 76 × 76 mm sticky note pads, paper clips and folded charging cables."
+        ]
+      ],
+      "related": [
+        [
+          "wheat-straw-pen-stand",
+          "A lighter, cheaper option if you only need to organise pens."
+        ],
+        [
+          "natural-cork-desk-mat",
+          "Place the organizer on a cork mat to protect the desk surface."
+        ],
+        [
+          "recycled-felt-desk-tray",
+          "Holds keys, earbuds and loose items the drawers are too small for."
+        ]
+      ]
+    },
+    {
+      "slug": "wheat-straw-pen-stand",
+      "sku": "ECO-DSK-002",
+      "category": "desk-organization",
+      "name": "Wheat Straw Pen Stand",
+      "h1": "Biodegradable Wheat Straw Pen Holder",
+      "title": "Biodegradable Pen Holder | Wheat Straw Pen Stand | EcoDesk",
+      "meta": "Biodegradable wheat straw pen stand holder with three compartments for pens, scissors and markers. Made from wheat straw fibre and a plant-based PLA binder.",
+      "keyword": "biodegradable pen holder",
+      "material_key": "wheat-straw",
+      "material": "Wheat straw fibre with PLA (plant-based) binder",
+      "price": 349,
+      "availability": "InStock",
+      "summary": "A light, three-compartment biodegradable pen holder (industrially compostable) made from leftover wheat straw fibre, sized for pens, markers, scissors and a ruler.",
+      "image": {
+        "file": "wheat-straw-pen-stand.svg",
+        "alt": "Biodegradable wheat straw pen stand with three compartments holding pens, a pencil and scissors"
+      },
+      "variants": {
+        "name": "Colour",
+        "param": "colour",
+        "options": [
+          [
+            "natural",
+            "Natural beige"
+          ],
+          [
+            "sage",
+            "Sage green"
+          ]
+        ]
+      },
+      "description": [
+        "Wheat straw is the stalk left over after the grain is harvested, and much of it is burned in the field. Turning that fibre into small, durable household items puts an agricultural by-product to use.",
+        "This pen stand mixes wheat straw fibre with PLA, a plant-based binder. That combination can break down in industrial composting facilities. It will not reliably break down in a home compost heap, and it is not accepted in plastic recycling, so the best end of life is a long working life followed by industrial composting where available."
+      ],
+      "specs": [
+        [
+          "Material",
+          "Wheat straw fibre with PLA binder"
+        ],
+        [
+          "Dimensions (W × D × H)",
+          "10 × 8 × 11 cm"
+        ],
+        [
+          "Compartments",
+          "3 (tall, medium and short)"
+        ],
+        [
+          "Weight",
+          "Approx. 120 g"
+        ],
+        [
+          "Heat tolerance",
+          "Keep below 60 °C; not for direct sunlight on a car dashboard"
+        ],
+        [
+          "SKU",
+          "ECO-DSK-002"
+        ]
+      ],
+      "use_cases": [
+        "Keeping pens, markers and highlighters upright on a study desk.",
+        "A small stationery caddy for a shared office or classroom table.",
+        "An affordable desk gift paired with a recycled paper notebook."
+      ],
+      "lifecycle": [
+        "Raw material: wheat straw fibre from post-harvest crop residue.",
+        "Care: wipe with a damp cloth; avoid dishwashers and boiling water, which can warp PLA.",
+        "End of life: industrially compostable where such facilities exist; otherwise dispose of it in general waste. Do not put it in plastic recycling."
+      ],
+      "faq": [
+        [
+          "Is this pen holder plastic-free?",
+          "It contains no petroleum plastic. The PLA binder is a bioplastic made from plant starch, which is why we describe it as plant-based rather than plastic-free."
+        ]
+      ],
+      "related": [
+        [
+          "bamboo-multi-tier-organizer",
+          "Upgrade to drawer storage when pens are not the only clutter."
+        ],
+        [
+          "plantable-seed-ink-pens",
+          "Fill the stand with paper-barrel seed pens."
+        ],
+        [
+          "recycled-paper-a5-notebook",
+          "Pair with a recycled notebook for a simple study set."
+        ]
+      ]
+    },
+    {
+      "slug": "recycled-felt-desk-tray",
+      "sku": "ECO-DSK-003",
+      "category": "desk-organization",
+      "name": "Recycled Felt Desktop Valet Tray",
+      "h1": "Recycled Felt Desk Valet Tray",
+      "title": "Recycled Felt Desk Tray | Minimalist Valet Tray | EcoDesk",
+      "meta": "Minimalist recycled felt desk tray for keys, earbuds, cables and coins. Soft, scratch-free and made from felt spun from recycled PET bottles.",
+      "keyword": "recycled felt desk tray",
+      "material_key": "recycled-felt",
+      "material": "Felt made from recycled PET bottles",
+      "price": 599,
+      "availability": "InStock",
+      "summary": "A soft-sided recycled felt desk tray that keeps keys, earbuds, cables and coins together without scratching the desk or your devices.",
+      "image": {
+        "file": "recycled-felt-desk-tray.svg",
+        "alt": "Grey recycled felt desk tray holding keys, wireless earbuds and a coiled cable"
+      },
+      "variants": {
+        "name": "Colour",
+        "param": "colour",
+        "options": [
+          [
+            "charcoal",
+            "Charcoal"
+          ],
+          [
+            "stone",
+            "Stone grey"
+          ]
+        ]
+      },
+      "description": [
+        "Small items are the main source of desk clutter. This tray gives them one landing spot, folded from a single sheet of thick felt and held with snap fasteners, so it can be unfolded flat for cleaning or storage.",
+        "The felt is spun from recycled PET bottles. That keeps plastic already in circulation in use for longer, but it is still a plastic-based textile: it can shed microfibres if machine washed, so we recommend spot cleaning instead."
+      ],
+      "specs": [
+        [
+          "Material",
+          "4 mm felt from recycled PET"
+        ],
+        [
+          "Dimensions (W × D × H)",
+          "22 × 14 × 4 cm"
+        ],
+        [
+          "Fastening",
+          "4 metal snap fasteners"
+        ],
+        [
+          "Weight",
+          "Approx. 90 g"
+        ],
+        [
+          "SKU",
+          "ECO-DSK-003"
+        ]
+      ],
+      "use_cases": [
+        "A catchall for keys, earbuds and a wallet next to your laptop.",
+        "Cable and adapter storage for travel; it unfolds flat in a bag.",
+        "A scratch-free tray for watches and glasses on a bedside or work desk."
+      ],
+      "lifecycle": [
+        "Raw material: recycled PET bottles spun into felt.",
+        "Care: brush off dust and spot clean with a damp cloth; avoid machine washing to limit microfibre shedding.",
+        "End of life: remove the metal snaps; some textile recycling programmes accept polyester felt."
+      ],
+      "faq": [
+        [
+          "Can the tray hold a phone?",
+          "Yes. The base is large enough for most phones up to about 6.7 inches lying flat."
+        ]
+      ],
+      "related": [
+        [
+          "natural-cork-desk-mat",
+          "The tray sits neatly on a cork mat beside the mouse."
+        ],
+        [
+          "bamboo-multi-tier-organizer",
+          "Use both: drawers for stationery, the tray for everyday carry."
+        ],
+        [
+          "wheat-straw-pen-stand",
+          "Another light, small-footprint organizer."
+        ]
+      ]
+    },
+    {
+      "slug": "bamboo-cable-management-box",
+      "sku": "ECO-DSK-004",
+      "category": "desk-organization",
+      "name": "Bamboo Cable Management Box",
+      "h1": "Solid Bamboo Cable Management Box",
+      "title": "Bamboo Cable Management Box | Hide Power Strips | EcoDesk",
+      "meta": "Bamboo cable management box that hides a power strip and chargers under a solid bamboo lid, with cable slots at both ends and ventilation gaps.",
+      "keyword": "bamboo cable management box",
+      "material_key": "bamboo",
+      "material": "Bamboo panels with water-based lacquer, natural rubber feet",
+      "price": 1299,
+      "availability": "InStock",
+      "summary": "A bamboo box that hides a power strip and charger bricks, with cable slots at both ends and a lid that doubles as a phone shelf.",
+      "image": {
+        "file": "bamboo-cable-management-box.svg",
+        "alt": "Bamboo cable management box on a desk with charging cables leaving through the side slots"
+      },
+      "variants": {
+        "name": "Finish",
+        "param": "finish",
+        "options": [
+          [
+            "natural",
+            "Natural bamboo"
+          ],
+          [
+            "carbonised",
+            "Carbonised (darker) bamboo"
+          ]
+        ]
+      },
+      "description": [
+        "Power strips and charger bricks are the messiest part of most desks. This box covers them completely: lift the lid, drop the strip inside, and route cables out through the rounded slots at either end.",
+        "Gaps under the lid let warm air escape, which matters because chargers produce heat. The box suits phone, laptop and lamp chargers; it is not designed for space heaters or other high-wattage appliances."
+      ],
+      "specs": [
+        [
+          "Material",
+          "Bamboo panels, water-based lacquer"
+        ],
+        [
+          "Outer size (W × D × H)",
+          "40 × 15 × 13.5 cm"
+        ],
+        [
+          "Fits",
+          "Power strips up to 36 cm long"
+        ],
+        [
+          "Cable slots",
+          "2 (one at each end)"
+        ],
+        [
+          "Feet",
+          "Natural rubber, non-slip"
+        ],
+        [
+          "SKU",
+          "ECO-DSK-004"
+        ]
+      ],
+      "use_cases": [
+        "Hiding the power strip behind a monitor or under a desk.",
+        "Keeping chargers away from pets and small children on a shelf.",
+        "Creating a tidy charging spot by the bed or entrance."
+      ],
+      "lifecycle": [
+        "Raw material: bamboo, which regrows from the root after harvest.",
+        "Care: dust with a dry cloth; unplug the strip before cleaning.",
+        "Safety: keep vent gaps clear and do not cover high-wattage appliances.",
+        "End of life: remove the rubber feet; laminated bamboo goes to wood recycling or general waste."
+      ],
+      "faq": [
+        [
+          "Will a surge protector fit?",
+          "Most single-row surge protectors up to 36 cm long and 6 cm tall fit, including their switch. Measure yours before choosing."
+        ]
+      ],
+      "related": [
+        [
+          "bamboo-multi-tier-organizer",
+          "Matching bamboo storage for the rest of the desk."
+        ],
+        [
+          "recycled-felt-desk-tray",
+          "Somewhere to put the earbuds you just charged."
+        ],
+        [
+          "natural-cork-desk-mat",
+          "Completes a tidy, cable-free workspace."
+        ]
+      ]
+    },
+    {
+      "slug": "natural-cork-desk-mat",
+      "sku": "ECO-MAT-001",
+      "category": "desk-mats-pads",
+      "name": "Dual-Sided Natural Cork Desk Pad",
+      "h1": "Large Dual-Sided Natural Cork Desk Pad",
+      "title": "Cork Desk Pad: Large Dual-Sided Natural Cork Mat | EcoDesk",
+      "meta": "Large 90 × 40 cm dual-sided natural cork desk pad with a smooth mouse-tracking side and a textured side. Water-resistant, non-slip and free of rubber backing.",
+      "keyword": "cork desk pad",
+      "material_key": "cork",
+      "material": "Agglomerated natural cork, 4 mm",
+      "price": 1499,
+      "availability": "InStock",
+      "summary": "A large cork desk pad that covers keyboard and mouse space, protects the desk and needs no synthetic backing to stay in place.",
+      "image": {
+        "file": "natural-cork-desk-mat.svg",
+        "alt": "Large dual-sided natural cork desk pad under a keyboard and mouse with water droplets beading on the surface"
+      },
+      "variants": {
+        "name": "Size",
+        "param": "size",
+        "options": [
+          [
+            "large",
+            "Large 90 × 40 cm",
+            1499
+          ],
+          [
+            "medium",
+            "Medium 60 × 30 cm",
+            999
+          ]
+        ]
+      },
+      "description": [
+        "Cork comes from the bark of the cork oak, which is stripped by hand roughly every nine years without felling the tree. The bark regrows, and the same trees are harvested for decades.",
+        "This mat uses fine-grain cork granules pressed into a 4 mm sheet. One side is sanded smooth for consistent optical mouse tracking and writing; the other has a slightly coarser texture that some people prefer for a softer keyboard feel. Cork's natural grip keeps the mat in place on wood and laminate without a rubber backing."
+      ],
+      "specs": [
+        [
+          "Material",
+          "Agglomerated natural cork"
+        ],
+        [
+          "Sizes",
+          "Large 90 × 40 cm or Medium 60 × 30 cm"
+        ],
+        [
+          "Thickness",
+          "4 mm"
+        ],
+        [
+          "Surfaces",
+          "Smooth side and textured side (reversible)"
+        ],
+        [
+          "Backing",
+          "None; natural cork grip"
+        ],
+        [
+          "SKU",
+          "ECO-MAT-001"
+        ]
+      ],
+      "use_cases": [
+        "Full keyboard-and-mouse setups that need one continuous surface.",
+        "Protecting wooden or laminate desks from scratches and mug rings.",
+        "Reducing keyboard noise in shared rooms and open offices."
+      ],
+      "lifecycle": [
+        "Raw material: bark harvested from living cork oak trees.",
+        "Care: wipe with a damp cloth and mild soap, then air dry flat. Do not soak or machine wash.",
+        "Storage: store flat or loosely rolled; tight rolling can crack the edges.",
+        "End of life: agglomerated cork uses a binder, so check local guidance; many cork collection schemes accept it for recycling into new cork products."
+      ],
+      "faq": [
+        [
+          "Does the cork mat smell when new?",
+          "Natural cork can have a faint woody smell for the first few days. Leaving it unrolled in a ventilated room usually clears it."
+        ]
+      ],
+      "related": [
+        [
+          "recycled-felt-desk-tray",
+          "Keeps small items in one spot on the mat."
+        ],
+        [
+          "bamboo-multi-tier-organizer",
+          "A natural-material organizer that matches the cork."
+        ],
+        [
+          "recycled-paper-a5-notebook",
+          "The smooth side gives a firm surface for writing in a notebook."
+        ]
+      ]
+    },
+    {
+      "slug": "recycled-wool-felt-desk-pad",
+      "sku": "ECO-MAT-002",
+      "category": "desk-mats-pads",
+      "name": "Recycled Wool Felt Desk Pad",
+      "h1": "Recycled Wool Felt Desk Pad with Stitched Edges",
+      "title": "Wool Felt Desk Pad | Recycled Wool, Stitched Edges | EcoDesk",
+      "meta": "Recycled wool felt desk pad with stitched edges in two sizes. Soft, quiet surface for keyboards and laptops, made from reclaimed wool fibres.",
+      "keyword": "wool felt desk pad",
+      "material_key": "wool-felt",
+      "material": "Felt from 70% recycled wool and 30% recycled polyester",
+      "price": 1999,
+      "availability": "InStock",
+      "summary": "A soft, 4 mm felt desk pad made mostly from reclaimed wool, with stitched edges that stop it fraying.",
+      "image": {
+        "file": "recycled-wool-felt-desk-pad.svg",
+        "alt": "Grey recycled wool felt desk pad with stitched edges under an open laptop"
+      },
+      "variants": {
+        "name": "Size",
+        "param": "size",
+        "options": [
+          [
+            "large",
+            "Large 90 × 40 cm",
+            1999
+          ],
+          [
+            "medium",
+            "Medium 70 × 30 cm",
+            1599
+          ]
+        ]
+      },
+      "description": [
+        "Wool felt is warm to the touch, absorbs keyboard noise and gives a laptop a stable, scratch-free base. This pad is pressed from wool fibres reclaimed from textile offcuts, blended with recycled polyester so it keeps its shape.",
+        "Because of that blend, it is not fully biodegradable. We state the 70/30 mix so you can compare it honestly with pure wool or cork alternatives."
+      ],
+      "specs": [
+        [
+          "Material",
+          "70% recycled wool, 30% recycled polyester"
+        ],
+        [
+          "Sizes",
+          "Large 90 × 40 cm or Medium 70 × 30 cm"
+        ],
+        [
+          "Thickness",
+          "4 mm"
+        ],
+        [
+          "Edges",
+          "Stitched with cotton thread"
+        ],
+        [
+          "Colour",
+          "Heather grey"
+        ],
+        [
+          "SKU",
+          "ECO-MAT-002"
+        ]
+      ],
+      "use_cases": [
+        "Typing-heavy setups where keyboard noise matters.",
+        "Cold desks and stone or glass tabletops.",
+        "Laptop-only workstations that need a soft, non-scratch base."
+      ],
+      "lifecycle": [
+        "Raw material: reclaimed wool fibres blended with recycled polyester.",
+        "Care: brush or vacuum regularly; dab stains with cold water, do not machine wash.",
+        "End of life: textile recycling where available; the blend cannot be composted."
+      ],
+      "faq": [
+        [
+          "Does an optical mouse work on felt?",
+          "Most do, but tracking is less precise than on cork. Pair the pad with a cork mouse pad if you need precise tracking."
+        ]
+      ],
+      "related": [
+        [
+          "cork-mouse-pad",
+          "Adds a precise tracking surface on top of the felt."
+        ],
+        [
+          "natural-cork-desk-mat",
+          "The firmer, water-resistant alternative."
+        ],
+        [
+          "bamboo-cable-management-box",
+          "Keeps chargers off the pad."
+        ]
+      ]
+    },
+    {
+      "slug": "cork-mouse-pad",
+      "sku": "ECO-MAT-003",
+      "category": "desk-mats-pads",
+      "name": "Natural Cork Mouse Pad",
+      "h1": "Natural Cork Mouse Pad",
+      "title": "Cork Mouse Pad | Natural, Rubber-Free | EcoDesk",
+      "meta": "Natural cork mouse pad with a smooth fine-grain surface for optical mice and no rubber backing. 25 × 20 cm rectangle or 22 cm round.",
+      "keyword": "cork mouse pad",
+      "material_key": "cork",
+      "material": "Agglomerated natural cork, 3 mm",
+      "price": 399,
+      "availability": "InStock",
+      "summary": "A compact mouse pad cut from fine-grain cork that grips the desk on its own and tracks smoothly with optical mice.",
+      "image": {
+        "file": "cork-mouse-pad.svg",
+        "alt": "Rectangular natural cork mouse pad with a white wireless mouse on top"
+      },
+      "variants": {
+        "name": "Shape",
+        "param": "shape",
+        "options": [
+          [
+            "rectangle",
+            "Rectangle 25 × 20 cm"
+          ],
+          [
+            "round",
+            "Round 22 cm"
+          ]
+        ]
+      },
+      "description": [
+        "Most mouse pads are polyester fabric on a synthetic rubber base. This one is a single 3 mm layer of fine-grain cork, sanded smooth on top, so it needs no glue between layers and no rubber backing.",
+        "Cork grips wood and laminate naturally, and its surface is consistent enough for everyday optical and laser mice. It is not a speed surface for competitive gaming."
+      ],
+      "specs": [
+        [
+          "Material",
+          "Agglomerated natural cork"
+        ],
+        [
+          "Shapes",
+          "Rectangle 25 × 20 cm or Round 22 cm"
+        ],
+        [
+          "Thickness",
+          "3 mm"
+        ],
+        [
+          "Backing",
+          "None"
+        ],
+        [
+          "SKU",
+          "ECO-MAT-003"
+        ]
+      ],
+      "use_cases": [
+        "Laptop users who carry a mouse between home and campus.",
+        "Small desks without room for a full desk mat.",
+        "Adding a precise tracking area to a felt desk pad."
+      ],
+      "lifecycle": [
+        "Raw material: bark from living cork oak trees.",
+        "Care: wipe with a barely damp cloth and let it dry flat.",
+        "End of life: cork collection schemes where available; otherwise general waste."
+      ],
+      "faq": [
+        [
+          "Will the edges fray?",
+          "Cork does not fray like fabric, but corners can crumble if bent sharply. Store it flat."
+        ]
+      ],
+      "related": [
+        [
+          "cork-wrist-rest",
+          "Matching cork for your wrist while typing."
+        ],
+        [
+          "natural-cork-desk-mat",
+          "Go bigger and cover keyboard and mouse."
+        ],
+        [
+          "recycled-wool-felt-desk-pad",
+          "Place it on felt for a precise tracking spot."
+        ]
+      ]
+    },
+    {
+      "slug": "cork-wrist-rest",
+      "sku": "ECO-MAT-004",
+      "category": "desk-mats-pads",
+      "name": "Natural Cork Keyboard Wrist Rest",
+      "h1": "Natural Cork Keyboard Wrist Rest",
+      "title": "Cork Wrist Rest for Keyboard | Natural Cork Bar | EcoDesk",
+      "meta": "Solid natural cork keyboard wrist rest with a gentle slope, in full-size or tenkeyless length. Firm, warm and free of foam or gel.",
+      "keyword": "cork wrist rest",
+      "material_key": "cork",
+      "material": "Solid agglomerated natural cork",
+      "price": 649,
+      "availability": "InStock",
+      "summary": "A firm cork wrist rest that keeps your wrists level with the keyboard, without memory foam or gel.",
+      "image": {
+        "file": "cork-wrist-rest.svg",
+        "alt": "Natural cork keyboard wrist rest placed in front of a dark mechanical keyboard"
+      },
+      "variants": {
+        "name": "Length",
+        "param": "length",
+        "options": [
+          [
+            "full",
+            "Full-size 44 cm",
+            649
+          ],
+          [
+            "tkl",
+            "Tenkeyless 36 cm",
+            549
+          ]
+        ]
+      },
+      "description": [
+        "A wrist rest raises the heel of your hand to the height of the keys, so your wrists stay straighter while you type. Use it to rest between bursts of typing rather than leaning on it constantly.",
+        "This rest is a solid block of cork with a gentle slope and rounded front edge. It is firmer than gel, does not flatten over time and has no fabric cover to wash."
+      ],
+      "specs": [
+        [
+          "Material",
+          "Solid agglomerated cork"
+        ],
+        [
+          "Lengths",
+          "Full-size 44 cm or Tenkeyless 36 cm"
+        ],
+        [
+          "Depth",
+          "8 cm"
+        ],
+        [
+          "Height",
+          "1.8 cm, sloping to 1.2 cm"
+        ],
+        [
+          "SKU",
+          "ECO-MAT-004"
+        ]
+      ],
+      "use_cases": [
+        "Mechanical keyboards with a tall front edge.",
+        "Long writing sessions for students and remote workers.",
+        "A warmer alternative to plastic or gel rests."
+      ],
+      "lifecycle": [
+        "Raw material: bark from living cork oak trees.",
+        "Care: wipe with a damp cloth; sand lightly to remove marks.",
+        "End of life: cork collection schemes where available."
+      ],
+      "faq": [
+        [
+          "Which length do I need?",
+          "Choose 44 cm for keyboards with a number pad and 36 cm for tenkeyless or compact keyboards."
+        ]
+      ],
+      "related": [
+        [
+          "cork-mouse-pad",
+          "Completes a matching cork set."
+        ],
+        [
+          "natural-cork-desk-mat",
+          "Place both on a large cork mat."
+        ],
+        [
+          "bamboo-multi-tier-organizer",
+          "Natural storage beside the keyboard."
+        ]
+      ]
+    },
+    {
+      "slug": "recycled-paper-a5-notebook",
+      "sku": "ECO-STN-001",
+      "category": "eco-stationery",
+      "name": "Recycled Paper Notebook A5",
+      "h1": "Recycled Paper Hardcover Notebook A5",
+      "title": "Recycled Paper Notebook A5 | Kraft Hardcover | EcoDesk",
+      "meta": "A5 recycled paper notebook with 192 pages of 80 gsm post-consumer paper, a kraft hardcover and lay-flat sewn binding. Ruled, unruled or dot grid.",
+      "keyword": "recycled paper notebook a5",
+      "material_key": "recycled-paper",
+      "material": "100% post-consumer recycled paper, kraft board cover",
+      "price": 299,
+      "availability": "InStock",
+      "summary": "A hardcover recycled paper notebook (A5) with 192 pages that lies flat for lecture notes, planning and sketching.",
+      "image": {
+        "file": "recycled-paper-a5-notebook.svg",
+        "alt": "A5 recycled paper notebook with kraft cover open flat beside a seed pen, used for college notes"
+      },
+      "variants": {
+        "name": "Ruling",
+        "param": "ruling",
+        "options": [
+          [
+            "ruled",
+            "Ruled"
+          ],
+          [
+            "unruled",
+            "Unruled (plain)"
+          ],
+          [
+            "dot",
+            "Dot grid"
+          ]
+        ]
+      },
+      "description": [
+        "This notebook uses 80 gsm paper made entirely from post-consumer waste paper, which is heavy enough to stop most gel pens showing through. The pages are sewn in sections rather than glued, so the book opens flat on the desk and survives a full semester of being carried around.",
+        "The cover is uncoated kraft board without plastic lamination, which means the whole notebook can go into paper recycling at the end of its life once you have finished with it."
+      ],
+      "specs": [
+        [
+          "Size",
+          "A5 (148 × 210 mm)"
+        ],
+        [
+          "Pages",
+          "192 pages (96 sheets)"
+        ],
+        [
+          "Paper",
+          "80 gsm, 100% post-consumer recycled"
+        ],
+        [
+          "Ruling",
+          "Ruled, unruled or dot grid"
+        ],
+        [
+          "Binding",
+          "Thread-sewn, lays flat"
+        ],
+        [
+          "Cover",
+          "Uncoated kraft hardboard, no lamination"
+        ],
+        [
+          "SKU",
+          "ECO-STN-001"
+        ]
+      ],
+      "use_cases": [
+        "Lecture and lab notes for college students, one notebook per subject.",
+        "Daily planning, journaling and meeting notes at work.",
+        "Sketching and bullet journalling with the dot grid option."
+      ],
+      "lifecycle": [
+        "Raw material: post-consumer waste paper, de-inked and re-pulped.",
+        "Care: keep dry; the uncoated cover marks more easily than laminated covers.",
+        "End of life: the notebook is paper and thread only and can go in paper recycling."
+      ],
+      "faq": [
+        [
+          "Is recycled paper bad for fountain pens?",
+          "80 gsm recycled paper works with most fine and medium fountain pen nibs, though very wet inks may feather slightly. Test on the last page first."
+        ]
+      ],
+      "related": [
+        [
+          "plantable-seed-ink-pens",
+          "Pens with paper barrels to write in it with."
+        ],
+        [
+          "wheat-straw-pen-stand",
+          "Keeps your pens upright next to the notebook."
+        ],
+        [
+          "natural-cork-desk-mat",
+          "A firm, smooth surface for writing at the desk."
+        ]
+      ]
+    },
+    {
+      "slug": "plantable-seed-ink-pens",
+      "sku": "ECO-STN-002",
+      "category": "eco-stationery",
+      "name": "Plantable Seed Ink Pens (5 Pack)",
+      "h1": "Plantable Seed Ink Pens: 5 Pack",
+      "title": "Plantable Seed Pens (Pack of 5) | Eco Pens | EcoDesk",
+      "meta": "Pack of 5 plantable seed pens with recycled paper barrels and a seed capsule in the cap end. Blue ballpoint ink; plant the barrel after removing the refill.",
+      "keyword": "plantable seed pens 5 pack",
+      "material_key": "paper-seed",
+      "material": "Recycled paper barrel, seed capsule, plastic ink refill",
+      "price": 249,
+      "availability": "OutOfStock",
+      "summary": "A plantable seed pens 5-pack: ballpoint pens with rolled recycled paper barrels and a capsule of seeds you can plant when the ink runs out.",
+      "image": {
+        "file": "plantable-seed-ink-pens.svg",
+        "alt": "Five plantable seed pens with recycled paper barrels and seed capsules beside a small pot of soil"
+      },
+      "variants": null,
+      "description": [
+        "Each pen has a barrel made from tightly rolled recycled paper and a small seed capsule at the end. When the ink runs out, pull out the refill, then plant the barrel capsule-end down in a pot of moist soil.",
+        "The pack includes five different seeds, such as basil, tomato and marigold, so you can see which grows best on your windowsill. The ink refill itself is plastic and should be removed before planting; it is the only part that does not go back into the soil."
+      ],
+      "specs": [
+        [
+          "Pack size",
+          "5 pens"
+        ],
+        [
+          "Ink",
+          "Blue ballpoint, 1.0 mm"
+        ],
+        [
+          "Barrel",
+          "Rolled recycled paper"
+        ],
+        [
+          "Seeds",
+          "5 varieties, one per pen (assortment may vary)"
+        ],
+        [
+          "Refill",
+          "Plastic; remove before planting"
+        ],
+        [
+          "SKU",
+          "ECO-STN-002"
+        ]
+      ],
+      "use_cases": [
+        "Everyday note-taking pens for students and offices.",
+        "Low-waste gifts for workshops, orientation kits and events.",
+        "A small, practical way to start a windowsill herb pot."
+      ],
+      "lifecycle": [
+        "Raw material: recycled paper barrel with natural seeds.",
+        "Care: keep the pens dry until planting so the seeds stay viable.",
+        "End of life: remove the plastic refill (general waste), then plant the barrel capsule-end down about 1 cm deep."
+      ],
+      "faq": [
+        [
+          "When will these pens be back in stock?",
+          "This prototype marks the pens as out of stock to demonstrate how unavailable products are handled: the page stays live, its structured data reports OutOfStock, and similar products are suggested."
+        ]
+      ],
+      "related": [
+        [
+          "recycled-paper-a5-notebook",
+          "The natural partner for a seed pen."
+        ],
+        [
+          "wheat-straw-pen-stand",
+          "A pen holder made from plant fibre."
+        ],
+        [
+          "bamboo-multi-tier-organizer",
+          "Its pen well and drawers hold spare pens and refills."
+        ]
+      ]
+    },
+    {
+      "slug": "recycled-kraft-sticky-notes",
+      "sku": "ECO-STN-003",
+      "category": "eco-stationery",
+      "name": "Recycled Kraft Sticky Notes",
+      "h1": "Recycled Kraft Sticky Notes (400 Sheets)",
+      "title": "Recycled Sticky Notes | Kraft Paper, 400 Sheets | EcoDesk",
+      "meta": "Recycled kraft paper sticky notes: 4 pads of 100 sheets, 76 × 76 mm, with a water-based adhesive and no plastic wrapping.",
+      "keyword": "recycled sticky notes",
+      "material_key": "recycled-paper",
+      "material": "100% recycled kraft paper, water-based adhesive",
+      "price": 199,
+      "availability": "InStock",
+      "summary": "Four pads of recycled sticky notes in unbleached kraft paper, packed in a paper band instead of plastic film.",
+      "image": {
+        "file": "recycled-kraft-sticky-notes.svg",
+        "alt": "Stacked pads of brown recycled kraft sticky notes with a handwritten note on top"
+      },
+      "variants": null,
+      "description": [
+        "These notes are unbleached kraft paper made from recycled fibre, which is why they are brown rather than bright yellow. The adhesive strip is water-based and repositionable.",
+        "Small amounts of sticky notes can usually go into paper recycling; the adhesive is screened out during pulping. Check your local guidance if you recycle them in bulk."
+      ],
+      "specs": [
+        [
+          "Contents",
+          "4 pads × 100 sheets"
+        ],
+        [
+          "Size",
+          "76 × 76 mm"
+        ],
+        [
+          "Paper",
+          "100% recycled kraft, unbleached"
+        ],
+        [
+          "Adhesive",
+          "Water-based, repositionable"
+        ],
+        [
+          "Packaging",
+          "Paper band, no plastic film"
+        ],
+        [
+          "SKU",
+          "ECO-STN-003"
+        ]
+      ],
+      "use_cases": [
+        "Exam revision and flashcard reminders.",
+        "Kanban-style task boards on a wall or monitor edge.",
+        "Marking pages in notebooks and textbooks."
+      ],
+      "lifecycle": [
+        "Raw material: recycled kraft paper.",
+        "Care: store flat and dry so the adhesive keeps its grip.",
+        "End of life: small quantities go in paper recycling."
+      ],
+      "faq": [
+        [
+          "Can I write on them with a highlighter?",
+          "Yes. Gel pens, pencils and markers all work; light highlighter colours show less on brown kraft."
+        ]
+      ],
+      "related": [
+        [
+          "recycled-paper-a5-notebook",
+          "Mark pages in a recycled notebook."
+        ],
+        [
+          "plantable-seed-ink-pens",
+          "Paper-barrel pens to write with."
+        ],
+        [
+          "wheat-straw-pen-stand",
+          "Keeps pads and pens together."
+        ]
+      ]
+    },
+    {
+      "slug": "coconut-shell-desk-bowl",
+      "sku": "ECO-STN-004",
+      "category": "eco-stationery",
+      "name": "Coconut Shell Desk Bowl",
+      "h1": "Coconut Shell Desk Bowl & Clip Dish",
+      "title": "Coconut Shell Bowl for Desk | Clip & Pin Dish | EcoDesk",
+      "meta": "Hand-finished coconut shell desk bowl for paper clips, pins and erasers. Made from discarded shells and finished with coconut oil; each grain is unique.",
+      "keyword": "coconut shell bowl for desk",
+      "material_key": "coconut-shell",
+      "material": "Coconut shell, coconut oil finish",
+      "price": 449,
+      "availability": "InStock",
+      "summary": "A small coconut shell bowl for desk clutter, made from a discarded shell, sanded and oiled to hold clips, pins and erasers.",
+      "image": {
+        "file": "coconut-shell-desk-bowl.svg",
+        "alt": "Polished brown coconut shell desk bowl holding silver paper clips and an eraser"
+      },
+      "variants": null,
+      "description": [
+        "Coconut shells are a by-product of coconut processing and are usually burned or discarded. This bowl turns one shell into a small, sturdy dish for the bits that otherwise roll around the desk.",
+        "Each shell is sanded by hand and finished with coconut oil, so colour, grain and exact size vary from piece to piece. A flat sanded base keeps it steady."
+      ],
+      "specs": [
+        [
+          "Material",
+          "Coconut shell"
+        ],
+        [
+          "Finish",
+          "Coconut oil"
+        ],
+        [
+          "Diameter",
+          "Approx. 11 to 13 cm (natural variation)"
+        ],
+        [
+          "Height",
+          "Approx. 5 cm"
+        ],
+        [
+          "SKU",
+          "ECO-STN-004"
+        ]
+      ],
+      "use_cases": [
+        "Paper clips, binder clips and push pins.",
+        "Erasers, sharpeners and USB drives.",
+        "A catchall for rings and earrings on a dressing table."
+      ],
+      "lifecycle": [
+        "Raw material: discarded coconut shells.",
+        "Care: wipe dry; re-oil with a little coconut oil if it looks dull. Not for food or liquids.",
+        "End of life: untreated except for oil, so it can be composted in pieces or returned to soil."
+      ],
+      "faq": [
+        [
+          "Is it food safe?",
+          "The coconut oil finish is food grade, but we do not market it as a food bowl because we have not tested it for food contact."
+        ]
+      ],
+      "related": [
+        [
+          "recycled-kraft-sticky-notes",
+          "Natural kraft notes to sit beside it."
+        ],
+        [
+          "recycled-felt-desk-tray",
+          "A larger catchall for keys and earbuds."
+        ],
+        [
+          "recycled-paper-a5-notebook",
+          "Completes a natural-material stationery set."
+        ]
+      ]
+    }
+  ],
+  "guides": [
+    {
+      "slug": "bamboo-vs-cork-desk-materials",
+      "title": "Bamboo vs Cork Desk Organizers: Material Guide | EcoDesk",
+      "h1": "Bamboo vs Cork Desk Organizer: Which Sustainable Material Is Best?",
+      "meta": "Bamboo vs cork desk organizer compared on durability, water resistance, care and end of life, plus recycled plastic, so you can pick the right material.",
+      "keyword": "bamboo vs cork desk organizer",
+      "image": {
+        "file": "material-comparison.svg",
+        "alt": "Side-by-side samples of bamboo, natural cork and recycled plastic desk materials"
+      },
+      "intro": [
+        "Bamboo, cork and recycled plastic all appear on products sold as sustainable desk accessories, but they behave very differently on a desk and at the end of their life. If you are deciding on a bamboo vs cork desk organizer, or wondering whether recycled plastic is the greener option, this guide compares the three materials on the things that matter day to day, so you can choose by use case instead of by label."
+      ],
+      "table": {
+        "head": [
+          "",
+          "Bamboo",
+          "Natural cork",
+          "Recycled plastic"
+        ],
+        "rows": [
+          [
+            "Best for",
+            "Rigid organizers, stands, drawers",
+            "Desk mats, pads, wrist rests",
+            "Trays, bins, budget organizers"
+          ],
+          [
+            "Durability",
+            "High; stiff and dent-resistant",
+            "Medium; flexible but scratches",
+            "Medium to high; can crack with age"
+          ],
+          [
+            "Water resistance",
+            "Good when finished; warps if soaked",
+            "Naturally water-resistant",
+            "Waterproof"
+          ],
+          [
+            "Raw material",
+            "Fast-regrowing grass",
+            "Bark of living cork oak trees",
+            "Post-consumer plastic waste"
+          ],
+          [
+            "Care",
+            "Dust; occasional oil",
+            "Damp wipe; air dry flat",
+            "Wash with soap and water"
+          ],
+          [
+            "End of life",
+            "Wood waste or recycling (adhesive limits composting)",
+            "Cork collection schemes where available",
+            "Plastic recycling if the type is accepted locally"
+          ],
+          [
+            "Main limitation",
+            "Laminated boards rely on adhesive",
+            "Scratches and dents show easily",
+            "Still plastic; hard to recycle again"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "h2": "The short answer: what is the most sustainable material for desk accessories?",
+          "paragraphs": [
+            "There is no single winner. For rigid items such as organizers, drawer units and stands, bamboo is usually the better choice. For surfaces you touch all day, such as desk mats, mouse pads and wrist rests, cork is usually better. Recycled plastic makes sense where an item must be fully waterproof or washable. In every case, the most sustainable desk accessory is the one that suits the job and stays on your desk for years.",
+            "The rest of this guide explains why, material by material, and ends with a checklist for spotting vague eco claims when you shop online."
+          ]
+        },
+        {
+          "h2": "How we compared bamboo, cork and recycled plastic",
+          "paragraphs": [
+            "We judged each material on six questions that a buyer can actually check on a product page or label:"
+          ],
+          "bullets": [
+            "Source: is the raw material renewable, and is it harvested without destroying the plant?",
+            "Durability: will the item keep its shape and look acceptable after years of daily use?",
+            "Water and heat: how does it cope with spilled tea, a damp cloth or a sunny window?",
+            "Care: what does it take to keep it clean?",
+            "What is mixed in: adhesives, binders, coatings or backings that change how green the product really is.",
+            "End of life: what can realistically happen to it in India once you have finished with it?"
+          ],
+          "after": [
+            "We did not score the materials on carbon footprint. Published figures depend heavily on the factory, the transport route and the product design, and we do not have product-specific data. Treat any single \"CO2 saved\" number on a listing with caution unless it explains how it was calculated."
+          ]
+        },
+        {
+          "h2": "Bamboo: strong, rigid and fast-growing",
+          "paragraphs": [
+            "Bamboo is not a tree but a member of the grass family, and some species are among the fastest-growing plants in the world: certain bamboos can grow around 91 centimetres in 24 hours. A harvested stem regrows from the same root system, so a bamboo plantation can be cut again within a few years without replanting."
+          ],
+          "subsections": [
+            {
+              "h3": "How bamboo becomes a desk organizer",
+              "paragraphs": [
+                "A bamboo stem is hollow, so it cannot be sawn into boards like timber. Instead, the stems are split into strips, flattened, dried and glued together into laminated panels. That is why most bamboo desk organizers, monitor stands and drawer units are made from laminated bamboo. The glue matters: lower-quality panels can use formaldehyde-based adhesives, so look for products that state a low-emission adhesive (for example an E1 or E0 rating) and a water-based finish."
+              ]
+            },
+            {
+              "h3": "Where bamboo performs best",
+              "paragraphs": [
+                "Bamboo is stiff, takes a fine finish and holds joints well, which makes it ideal for anything that has to keep its shape under load: multi-tier organizers, cable boxes, monitor risers and pen holders with thin walls. A well-made [bamboo desk organizer with drawers](product:bamboo-multi-tier-organizer) can last many years of daily use and tends to look better with age if it is kept dry."
+              ]
+            },
+            {
+              "h3": "Limits of bamboo",
+              "bullets": [
+                "Water: finished bamboo copes with a damp cloth, but standing water or a soaked base can make the panels swell or warp.",
+                "Adhesive: laminated bamboo is not pure plant material, which rules out home composting at the end of its life.",
+                "Weight: a large bamboo unit is heavier than a plastic one, which matters if you move desks often."
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Cork: soft, grippy and harvested without felling the tree",
+          "paragraphs": [
+            "Cork is the outer bark of the cork oak, a tree that grows mainly around the western Mediterranean, and it is harvested by hand from living trees. As the encyclopedia entry on [cork as a material](https://en.wikipedia.org/wiki/Cork_(material)) explains, the bark is first removed when a tree is 25 to 30 years old and then usually every nine years; the tree is not cut down and keeps growing between harvests.",
+            "Cork is made largely of suberin, a water-repelling substance, which is why it is naturally water-resistant and has been used for bottle stoppers for centuries. On a desk, the same properties give it a soft, warm feel, natural grip on wood and laminate, and a surface that does not need a rubber backing to stay in place."
+          ],
+          "subsections": [
+            {
+              "h3": "Where cork performs best",
+              "paragraphs": [
+                "Choose cork for surfaces you touch: desk mats, mouse pads and wrist rests. A [dual-sided cork desk pad](product:natural-cork-desk-mat) protects the desk, quietens the keyboard and gives an optical mouse a consistent surface, while a [cork keyboard wrist rest](product:cork-wrist-rest) stays firm without foam or gel."
+              ]
+            },
+            {
+              "h3": "Limits of cork",
+              "bullets": [
+                "Scratches: cork is soft, so pen pressure, keys and sharp corners leave visible marks.",
+                "Edges: thin mats can crumble at the corners unless the edges are sealed or bound.",
+                "Binders: most mats are agglomerated cork, made from granules pressed together with a binder. Ask what the binder is, because it decides whether the mat can be composted.",
+                "Structure: cork is too soft for rigid organizers or anything that must carry weight."
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Recycled plastic: waterproof and cheap, but still plastic",
+          "paragraphs": [
+            "Recycled plastic organizers are usually made from PET (drinks bottles), HDPE or polypropylene that has been collected, cleaned and re-melted. They are fully waterproof, easy to wash and often the cheapest option, which suits kitchens, labs, classrooms and shared desks."
+          ],
+          "subsections": [
+            {
+              "h3": "What \"recycled\" should mean on a label",
+              "paragraphs": [
+                "Look for a stated percentage of recycled content and, ideally, whether it is post-consumer (collected after people used it) or pre-consumer (factory offcuts). \"Made with recycled material\" without a number can mean almost anything."
+              ]
+            },
+            {
+              "h3": "Limits of recycled plastic",
+              "bullets": [
+                "It is still plastic: it will not biodegrade, and textiles made from recycled PET, such as felt, can shed microfibres if machine-washed.",
+                "Each recycling loop lowers the quality of the plastic, so a recycled item is often harder to recycle again.",
+                "It can crack and fade after years in strong sunlight."
+              ],
+              "after": [
+                "Recycled PET felt shows the trade-off clearly. Our [recycled felt desk tray](product:recycled-felt-desk-tray) keeps bottle plastic in use for longer, and we say plainly that it is a plastic-based textile that should be spot-cleaned rather than machine-washed."
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Bamboo desk organizer vs recycled plastic desk organizer",
+          "paragraphs": [
+            "A recycled plastic organizer is usually cheaper, fully waterproof and easy to wash, which suits kitchens, labs and shared spaces. A bamboo organizer costs more but feels sturdier, looks warmer on a home desk and avoids adding more plastic to your space. If you choose recycled plastic, check that the recycled content is stated as a percentage, not just as \"contains recycled material\".",
+            "For a home office or study desk that stays dry, bamboo is the better long-term choice. For a wet or shared space where things get knocked over and washed, recycled plastic is the practical one."
+          ],
+          "links": [
+            [
+              "category",
+              "desk-organization",
+              "Browse eco-friendly desk organizers"
+            ]
+          ]
+        },
+        {
+          "h2": "Bamboo vs cork: the right material for each desk item",
+          "paragraphs": [
+            "Most desks need both materials. Use this as a quick guide:"
+          ],
+          "bullets": [
+            "Desk organizer with drawers: bamboo, for rigidity and joinery.",
+            "Pen holder: bamboo, or [wheat straw fibre](product:wheat-straw-pen-stand) for a lighter, cheaper option.",
+            "Cable management box: bamboo, because a rigid lid and sides hide a power strip neatly.",
+            "Desk mat or desk pad: cork for writing and mouse work, or [recycled wool felt](product:recycled-wool-felt-desk-pad) for a softer, typing-heavy setup.",
+            "Mouse pad and wrist rest: cork.",
+            "Catch-all tray for keys and earbuds: recycled felt, or a natural [coconut shell bowl](product:coconut-shell-desk-bowl)."
+          ],
+          "links": [
+            [
+              "category",
+              "desk-mats-pads",
+              "Compare natural cork desk mats"
+            ],
+            [
+              "product",
+              "bamboo-cable-management-box",
+              "Bamboo cable management box"
+            ]
+          ]
+        },
+        {
+          "h2": "How to spot vague eco claims when you shop online",
+          "paragraphs": [
+            "Words such as \"eco-friendly\", \"sustainable\" and \"natural\" are what many shoppers type into a search box when they look for greener products, so sellers place them in product titles and descriptions to rank higher in search results. That is normal [search engine optimisation practice](https://seonalabs.com), but it means the label on its own tells you very little. Demand is real: a Bain & Company survey published in April 2025 found that nearly 80% of consumers in India are very or extremely concerned about sustainability, which is exactly why these words appear on so many listings.",
+            "Before you buy any desk accessory marketed as sustainable, check for these facts:"
+          ],
+          "bullets": [
+            "A full material breakdown, including binders, adhesives, coatings and backings.",
+            "A recycled-content percentage, not just the word \"recycled\".",
+            "Certification claims with a licence or certificate number you can look up, not a logo alone.",
+            "Care instructions that help the product last.",
+            "An honest end-of-life route: which bin it goes in, and which parts must be separated first.",
+            "Real reviews, or none at all, rather than ratings that cannot be traced."
+          ],
+          "after": [
+            "Every EcoDesk product page follows this checklist, including the parts that are not compostable. You can read how we apply it on our [About Us page](page:/about/)."
+          ]
+        },
+        {
+          "h2": "Care and end of life for each material",
+          "subsections": [
+            {
+              "h3": "Bamboo",
+              "paragraphs": [
+                "Dust with a dry cloth, wipe spills straight away and rub in a little food-safe oil once or twice a year if the surface looks dry. At the end of its life, laminated bamboo goes with wood or dry waste; the adhesive means it should not go into a home compost heap."
+              ]
+            },
+            {
+              "h3": "Cork",
+              "paragraphs": [
+                "Wipe with a damp microfibre cloth and a drop of mild soap, then let it air dry flat. Never soak cork or use harsh solvents. Pure cork offcuts can be composted, but agglomerated cork depends on its binder, so treat it as dry waste unless the maker says otherwise."
+              ]
+            },
+            {
+              "h3": "Recycled plastic",
+              "paragraphs": [
+                "Wash with soap and water. At the end of its life, put it in dry waste for plastic recycling only if your local collection accepts that plastic type; check the resin code moulded into the item."
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Our verdict",
+          "paragraphs": [
+            "Choose bamboo for structure, cork for surfaces and recycled plastic only where something must be waterproof and washable. Whatever you pick, a product you keep using for years beats a \"greener\" product you replace after one semester."
+          ],
+          "links": [
+            [
+              "guide",
+              "eco-friendly-notebooks-for-college-students",
+              "Eco-friendly notebooks for college students"
+            ],
+            [
+              "category",
+              "eco-stationery",
+              "Browse sustainable stationery"
+            ]
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Are bamboo desk organizers durable?",
+          "Yes. Kept dry and dusted, a well-finished bamboo organizer resists denting and warping and can last many years of daily use."
+        ],
+        [
+          "Is cork more sustainable than bamboo?",
+          "Both come from renewable plants. Cork is stripped from living trees without felling them, and bamboo regrows from its roots after cutting. The bigger difference is how each product is made: check the binder in agglomerated cork and the adhesive in laminated bamboo."
+        ],
+        [
+          "Is a recycled plastic desk organizer eco-friendly?",
+          "It is better than one made from new plastic because it keeps existing waste in use, but it is still plastic. Choose it when you need something fully waterproof and washable, and check the recycled-content percentage."
+        ],
+        [
+          "How do you clean and maintain a natural cork desk pad?",
+          "Wipe it with a damp microfibre cloth and mild soap, then let it air dry flat. Avoid soaking it or using harsh solvents."
+        ],
+        [
+          "Can bamboo get wet?",
+          "Finished bamboo copes with a damp cloth and the odd spill if you wipe it quickly. Standing water can make laminated panels swell, so keep bamboo organizers away from sinks and plant pots."
+        ]
+      ],
+      "secondary_keywords": [
+        "what is the most sustainable material for desk accessories",
+        "bamboo desk organizer vs recycled plastic organizer",
+        "is cork sustainable"
+      ],
+      "type": "Blog article",
+      "published": "2026-10-20",
+      "updated": "2026-11-24",
+      "sources": [
+        [
+          "Cork (material), Wikipedia",
+          "https://en.wikipedia.org/wiki/Cork_(material)",
+          "age at first harvest, nine-year harvest interval, suberin and water resistance"
+        ],
+        [
+          "Bamboo, Wikipedia",
+          "https://en.wikipedia.org/wiki/Bamboo",
+          "bamboo as a grass and its growth rate"
+        ],
+        [
+          "Bain & Company: India consumer sustainability survey (April 2025)",
+          "https://www.bain.com/insights/sustainability-is-a-natural-part-of-indias-consumer-journey-not-a-marketing-ploy/",
+          "Bain Consumer Lab ESG Survey 2024, n = 2,000 consumers in India"
+        ]
+      ]
+    },
+    {
+      "slug": "eco-friendly-notebooks-for-college-students",
+      "title": "Best Eco-Friendly Notebooks for College Students | EcoDesk",
+      "h1": "Eco-Friendly Notebooks for College Students: How to Choose",
+      "meta": "What makes a notebook eco-friendly: recycled content, paper weight, binding and cover. A practical checklist for college students choosing greener notebooks.",
+      "keyword": "eco-friendly notebooks for college students",
+      "image": {
+        "file": "recycled-paper-a5-notebook.svg",
+        "alt": "Recycled paper A5 notebook with kraft cover open on a student desk"
+      },
+      "intro": [
+        "College students buy more notebooks than almost anyone else, which makes notebooks one of the easiest places to cut waste. But \"eco-friendly\" on a cover can mean anything from fully recycled paper to a single recycled page. This guide to eco-friendly notebooks for college students turns the label into five things you can check before you buy."
+      ],
+      "sections": [
+        {
+          "h2": "1. Check the recycled content",
+          "paragraphs": [
+            "Look for a stated percentage of post-consumer recycled content. Post-consumer means the fibre came from paper people already used, which keeps waste out of landfill. Vague claims such as \"eco paper\" without a number are hard to verify.",
+            "100% post-consumer is the strongest claim. A notebook with 30% recycled content still uses mostly new fibre, which is better than nothing but worth knowing before you pay extra for it."
+          ]
+        },
+        {
+          "h2": "2. Choose the right paper weight (gsm)",
+          "paragraphs": [
+            "Paper weight is measured in grams per square metre, written gsm. As the reference entry on [paper grammage and gsm](https://en.wikipedia.org/wiki/Grammage) notes, typical office paper is 80 gsm. For students, 70 to 90 gsm is the sweet spot: lighter paper lets gel pens and highlighters show through, which wastes the back of every page, while heavier paper adds weight to a bag you carry all day."
+          ]
+        },
+        {
+          "h2": "3. Prefer sewn bindings and uncoated covers",
+          "paragraphs": [
+            "Thread-sewn notebooks lie flat and last a full semester. Uncoated kraft covers can go straight into paper recycling, while plastic-laminated covers and metal spirals must be separated first.",
+            "Spiral notebooks are convenient for tearing out pages, but the coil has to come off before the paper can be recycled. If you prefer spirals, choose one with a cardboard cover so only the coil needs separating."
+          ],
+          "links": [
+            [
+              "product",
+              "recycled-paper-a5-notebook",
+              "Recycled paper hardcover notebook A5"
+            ]
+          ]
+        },
+        {
+          "h2": "4. Match the ruling to the subject",
+          "paragraphs": [
+            "Ruled pages suit theory subjects, dot grid suits diagrams and code sketches, and unruled pages suit drawing and mind maps. Picking the right ruling means fewer half-used notebooks at the end of term."
+          ]
+        },
+        {
+          "h2": "5. Count the pages you will actually use",
+          "paragraphs": [
+            "A 192-page A5 notebook usually covers one subject for a semester. One thick notebook per subject, instead of several thin ones, means fewer covers and less packaging, and a half-used notebook can become next term's rough book instead of waste."
+          ]
+        },
+        {
+          "h2": "Recycled paper vs regular paper: does it write differently?",
+          "paragraphs": [
+            "Modern recycled paper at 70 to 90 gsm handles ballpoint pens, gel pens and pencils well. It can be slightly off-white or speckled, which some people find easier on the eyes under bright lights. Fountain pens and heavy markers are more likely to feather on any lighter paper, recycled or not, so test a page first."
+          ]
+        },
+        {
+          "h2": "Build a low-waste study kit",
+          "paragraphs": [
+            "Pair one recycled notebook per subject with paper-barrel pens and a simple pen stand, and you have a complete eco friendly stationery set that costs about the same as a conventional one. For the rest of your desk, our [bamboo vs cork material guide](guide:bamboo-vs-cork-desk-materials) explains which material suits each item."
+          ],
+          "links": [
+            [
+              "category",
+              "eco-stationery",
+              "Browse sustainable stationery"
+            ],
+            [
+              "product",
+              "plantable-seed-ink-pens",
+              "Plantable seed ink pens"
+            ]
+          ]
+        },
+        {
+          "h2": "How to dispose of a used notebook",
+          "paragraphs": [
+            "Remove any metal spiral, elastic band or plastic pocket, then put the paper and an uncoated kraft cover into paper recycling or dry waste. Glossy or laminated covers usually carry a plastic film, so tear them off and treat them as general waste if your local collection does not accept them."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Is recycled paper good for writing?",
+          "Yes. Recycled paper at 70 to 90 gsm works well with ballpoint, gel pens and pencils. It may be slightly off-white, which many people find easier on the eyes."
+        ],
+        [
+          "What gsm is best for college notebooks?",
+          "70 to 90 gsm. It stops most gel pens showing through without making the notebook heavy to carry."
+        ],
+        [
+          "Are spiral notebooks eco-friendly?",
+          "They can be if the paper is recycled, but the coil must be removed before recycling. Sewn notebooks with kraft covers are easier to recycle in one go."
+        ]
+      ],
+      "type": "Buying guide",
+      "published": "2026-10-20",
+      "updated": "2026-11-24",
+      "sources": [
+        [
+          "Grammage, Wikipedia",
+          "https://en.wikipedia.org/wiki/Grammage",
+          "definition of gsm and the typical weight of office paper"
+        ]
+      ]
+    }
+  ],
+  "about": {
+    "slug": "about",
+    "crumb": "About us",
+    "title": "About EcoDesk | Sustainable Desk Accessories Brand",
+    "h1": "About EcoDesk: An Honest Sustainable Desk Accessories Brand",
+    "meta": "Who we are, why EcoDesk exists and how we compare sustainable desk accessories brands and materials: our standards, our team and how to reach us.",
+    "keyword": "sustainable desk accessories brands",
+    "lead": "EcoDesk is a small, student-built catalogue of sustainable desk accessories. This page explains who we are, how we choose and describe products, and what we will never claim.",
+    "sections": [
+      [
+        "Who we are",
+        [
+          "EcoDesk is a fictional catalogue built as an academic search engine optimisation project (CSET489, Bennett University). It shows how a small online store with a handful of products can be organised so that both shoppers and search engines understand it. Nothing on the site can be bought; checkout, payment and accounts are disabled on purpose."
+        ]
+      ],
+      [
+        "Why EcoDesk exists",
+        [
+          "When we compared sustainable desk accessories brands that sell to students and home offices in India, we kept finding the same problems: vague \"eco\" labels, copied supplier descriptions and product pages with no material breakdown or care advice. EcoDesk is our answer: a catalogue where every claim can be checked on the page."
+        ]
+      ],
+      [
+        "Who we write for",
+        [
+          "Our two reference shoppers are a remote worker setting up a calm home office and a college student stocking up for the semester. Every product page and [buying guide](page:/guides/) is written to answer the questions they ask before they buy, from \"will a gel pen bleed through this paper?\" to \"which bin does this go in at the end?\"."
+        ]
+      ],
+      [
+        "How we choose materials",
+        [
+          "We favour renewable plant materials (bamboo, cork, wheat straw fibre, recycled paper) and materials that keep existing waste in use (recycled PET felt). For every product we state the binder, finish or non-recyclable part, because a sustainability claim that hides those details cannot be checked."
+        ]
+      ],
+      [
+        "How we write product information",
+        [
+          "Product descriptions, specifications and care notes are written by the project team, not copied from suppliers. Prices, stock levels and shipping times are prototype assumptions and are labelled as such. We do not publish ratings, reviews or certifications that have not been earned."
+        ]
+      ],
+      [
+        "What we will not claim",
+        [
+          "We do not call a product plastic-free when it contains a bioplastic binder, and we do not call it compostable unless it breaks down in a realistic disposal route. Wheat straw items, for example, are described as industrially compostable rather than home-compostable, and recycled felt is described as a recycled plastic textile. If a certification would be needed to support a claim, the claim is left out until the certificate exists."
+        ]
+      ],
+      [
+        "How we measure this site",
+        [
+          "We use Google Analytics 4 to count visits and to see which pages are read and which links are clicked, so we can improve the content. It does not identify you by name, we do not use its advertising features, and no data is sold. Google Search Console shows us which searches lead to our pages."
+        ]
+      ],
+      [
+        "Who built this site",
+        [
+          "Rishang Panwar (website development and technical SEO) and Jenish Mandaliya (keyword research, analytics and testing), Group SEO-031, School of Computer Science Engineering and Technology, Bennett University, under the supervision of Dr. Amit Kumar."
+        ]
+      ],
+      [
+        "Contact",
+        [
+          "EcoDesk is a student project, so there is no customer service desk and no orders to track. For questions about the project, contact the team through the School of Computer Science Engineering and Technology (SCSET), Bennett University, Greater Noida."
+        ]
+      ]
+    ]
+  },
+  "project": {
+    "title": "SEO031 Project Overview: E-commerce SEO Prototype | EcoDesk",
+    "h1": "E-commerce SEO Prototype for a Small Product Catalogue",
+    "meta": "Project overview for CSET489 SEO031: personas, query map, catalogue architecture, URL policy, structured-data tests and crawl comparison for the EcoDesk prototype.",
+    "problem": "Small online catalogues frequently copy supplier descriptions, create thin category pages, expose many filter combinations, and use product names that do not explain what the item is. Search engines and shoppers then struggle to distinguish categories, variants, and near-duplicate products.",
+    "goal": "Create a logical catalogue in which category pages satisfy browsing intent and product pages answer detailed purchase questions, deciding which filtered or sorted URLs are crawlable, how variants are represented, how canonical URLs are chosen, and how product information stays truthful and unique.",
+    "answers": [
+      [
+        "Distinct categories",
+        "3 live collections with unique intros, buying advice and FAQs; a 4th collection is planned and not linked until it has real pages."
+      ],
+      [
+        "Descriptive product names",
+        "Names state material and type (e.g. \"Recycled Paper Hardcover Notebook A5\"), not marketing labels."
+      ],
+      [
+        "Unique, truthful copy",
+        "Original specifications, use cases, care and end-of-life notes; binders, blends and non-recyclable parts are disclosed."
+      ],
+      [
+        "Controlled filters",
+        "Filter and sort URLs are usable but blocked in robots.txt and canonicalised to the clean category."
+      ],
+      [
+        "One URL per product",
+        "Size, colour and ruling variants are selected on the product page; the canonical never changes."
+      ],
+      [
+        "Validated markup",
+        "Product, Offer and BreadcrumbList JSON-LD generated from the same data as the visible page and checked on every build."
+      ]
+    ],
+    "personas": [
+      {
+        "name": "Ananya Sharma",
+        "age": 27,
+        "role": "Remote UX designer",
+        "location": "Bengaluru",
+        "device": "Discovers on mobile in the evening, compares on a laptop at the desk.",
+        "goals": [
+          "A tidy, calm home office that looks good on video calls",
+          "Products that last years, not months"
+        ],
+        "pains": [
+          "Cable clutter behind the monitor",
+          "Vague 'eco' claims she cannot verify"
+        ],
+        "trust": [
+          "Clear material breakdown",
+          "Care and end-of-life instructions",
+          "No fake reviews"
+        ],
+        "journey": [
+          [
+            "Informational",
+            "what is the most sustainable material for desk accessories",
+            "/guides/bamboo-vs-cork-desk-materials/"
+          ],
+          [
+            "Category",
+            "eco friendly desk organizer",
+            "/categories/desk-organization/"
+          ],
+          [
+            "Comparison",
+            "bamboo desk organizer vs recycled plastic organizer",
+            "/guides/bamboo-vs-cork-desk-materials/"
+          ],
+          [
+            "Product",
+            "bamboo cable management box",
+            "/products/bamboo-cable-management-box/"
+          ]
+        ]
+      },
+      {
+        "name": "Rohan Verma",
+        "age": 21,
+        "role": "CS undergraduate",
+        "location": "Greater Noida",
+        "device": "Mobile only; searches between lectures on campus Wi-Fi.",
+        "goals": [
+          "Affordable stationery for a full semester",
+          "Cut plastic use without extra effort"
+        ],
+        "pains": [
+          "Thin notebooks where gel pens bleed through",
+          "Product pages with no specifications"
+        ],
+        "trust": [
+          "Paper weight and page count stated",
+          "Honest limits (e.g. plastic ink refills)",
+          "Price shown upfront"
+        ],
+        "journey": [
+          [
+            "Informational",
+            "best eco-friendly notebooks for college students",
+            "/guides/eco-friendly-notebooks-for-college-students/"
+          ],
+          [
+            "Category",
+            "eco friendly stationery set",
+            "/categories/eco-stationery/"
+          ],
+          [
+            "Comparison",
+            "cork desk mat vs leather desk pad",
+            "/categories/desk-mats-pads/"
+          ],
+          [
+            "Product",
+            "recycled paper notebook a5",
+            "/products/recycled-paper-a5-notebook/"
+          ]
+        ]
+      }
+    ],
+    "query_map": [
+      [
+        "best eco-friendly notebooks for college students",
+        "Informational",
+        "/guides/eco-friendly-notebooks-for-college-students/",
+        "Rohan"
+      ],
+      [
+        "what is the most sustainable material for desk accessories",
+        "Informational",
+        "/guides/bamboo-vs-cork-desk-materials/",
+        "Ananya"
+      ],
+      [
+        "how to clean a natural cork desk pad",
+        "Informational",
+        "/products/natural-cork-desk-mat/",
+        "Ananya"
+      ],
+      [
+        "sustainable desk accessories",
+        "Category (broad)",
+        "/",
+        "Both"
+      ],
+      [
+        "eco friendly desk organizer",
+        "Category",
+        "/categories/desk-organization/",
+        "Ananya"
+      ],
+      [
+        "natural cork desk mat",
+        "Category",
+        "/categories/desk-mats-pads/",
+        "Ananya"
+      ],
+      [
+        "eco friendly stationery set",
+        "Category",
+        "/categories/eco-stationery/",
+        "Rohan"
+      ],
+      [
+        "bamboo vs cork desk organizer",
+        "Comparison",
+        "/guides/bamboo-vs-cork-desk-materials/",
+        "Ananya"
+      ],
+      [
+        "bamboo desk organizer vs recycled plastic organizer",
+        "Comparison",
+        "/guides/bamboo-vs-cork-desk-materials/",
+        "Ananya"
+      ],
+      [
+        "cork vs wool felt desk pad",
+        "Comparison",
+        "/categories/desk-mats-pads/",
+        "Both"
+      ],
+      [
+        "bamboo desk organizer with drawers",
+        "Product",
+        "/products/bamboo-multi-tier-organizer/",
+        "Ananya"
+      ],
+      [
+        "bamboo cable management box",
+        "Product",
+        "/products/bamboo-cable-management-box/",
+        "Ananya"
+      ],
+      [
+        "cork wrist rest",
+        "Product",
+        "/products/cork-wrist-rest/",
+        "Ananya"
+      ],
+      [
+        "recycled paper notebook a5",
+        "Product",
+        "/products/recycled-paper-a5-notebook/",
+        "Rohan"
+      ],
+      [
+        "plantable seed pens 5 pack",
+        "Product",
+        "/products/plantable-seed-ink-pens/",
+        "Rohan"
+      ],
+      [
+        "recycled sticky notes",
+        "Product",
+        "/products/recycled-kraft-sticky-notes/",
+        "Rohan"
+      ]
+    ]
+  },
+  "guides_hub": {
+    "title": "Sustainable Desk Buying Guides | EcoDesk",
+    "meta": "Material comparisons and buying checklists for sustainable desk accessories, eco-friendly notebooks and natural cork desk mats.",
+    "h1": "Sustainable Desk Buying Guides",
+    "lead": "Practical, material-first guides to help you compare sustainable desk accessories before you choose.",
+    "image": {
+      "file": "material-comparison.svg",
+      "alt": "Bamboo, cork and recycled plastic material samples"
+    },
+    "sections": [
+      {
+        "h2": "What these guides cover",
+        "paragraphs": [
+          "Product pages answer \"what is this item and how do I look after it?\". These guides answer the questions that come before that: which material suits the job, what an eco-friendly label should actually mean, and which specifications are worth checking. Each guide links to the relevant collection so you can move straight from research to comparing products."
+        ],
+        "bullets": [
+          "Material comparisons: bamboo, cork, recycled plastic, wool felt and wheat straw fibre, compared on durability, care and end of life.",
+          "Buying checklists: what to check on a label before you buy notebooks, desk mats or organizers.",
+          "Care and disposal advice: how to make each item last, and which bin it goes in at the end."
+        ]
+      },
+      {
+        "h2": "Start with the question you have",
+        "bullets": [
+          "Not sure which material to choose? Read [bamboo vs cork desk organizers](guide:bamboo-vs-cork-desk-materials).",
+          "Stocking up for a new semester? Start with [eco-friendly notebooks for college students](guide:eco-friendly-notebooks-for-college-students).",
+          "Want to know how we judge sustainability claims? Read [our standards on the About Us page](page:/about/)."
+        ]
+      },
+      {
+        "h2": "How we write these guides",
+        "paragraphs": [
+          "Every guide is written by the EcoDesk team from the specifications we publish and from cited reference sources, which are listed at the end of each article. We do not accept payment for recommendations, we do not publish ratings we have not earned, and we name the limits of each material, including the parts that cannot be composted or recycled.",
+          "Guides on cork vs wool felt desk pads, low-waste cable management and choosing a laptop stand are planned. Like planned products, they are not linked or listed in the sitemap until they are published."
+        ]
+      }
+    ]
+  }
+}

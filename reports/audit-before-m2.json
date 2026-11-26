@@ -1,0 +1,1425 @@
+{
+  "site_url": "https://ecodesk.online",
+  "mode": "local (C:/Users/hp/AppData/Local/Temp/claude/91fc383d4a9c0392/0259a930-57d4-4dc7-828c-1e8baa650347/scratchpad/dist-before)",
+  "sitemap_urls": [
+    "https://ecodesk.online/",
+    "https://ecodesk.online/categories/desk-organization/",
+    "https://ecodesk.online/categories/desk-mats-pads/",
+    "https://ecodesk.online/categories/eco-stationery/",
+    "https://ecodesk.online/products/bamboo-multi-tier-organizer/",
+    "https://ecodesk.online/products/wheat-straw-pen-stand/",
+    "https://ecodesk.online/products/recycled-felt-desk-tray/",
+    "https://ecodesk.online/products/bamboo-cable-management-box/",
+    "https://ecodesk.online/products/natural-cork-desk-mat/",
+    "https://ecodesk.online/products/recycled-wool-felt-desk-pad/",
+    "https://ecodesk.online/products/cork-mouse-pad/",
+    "https://ecodesk.online/products/cork-wrist-rest/",
+    "https://ecodesk.online/products/recycled-paper-a5-notebook/",
+    "https://ecodesk.online/products/plantable-seed-ink-pens/",
+    "https://ecodesk.online/products/recycled-kraft-sticky-notes/",
+    "https://ecodesk.online/products/coconut-shell-desk-bowl/",
+    "https://ecodesk.online/guides/",
+    "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+    "https://ecodesk.online/guides/eco-friendly-notebooks-for-college-students/",
+    "https://ecodesk.online/sustainability/"
+  ],
+  "before": {
+    "crawled": 36,
+    "indexable": 36,
+    "parameter_urls": 14,
+    "duplicate_groups": [
+      [
+        "https://ecodesk.online/categories/desk-mats-pads/",
+        "https://ecodesk.online/categories/desk-mats-pads/?filter_material=cork",
+        "https://ecodesk.online/categories/desk-mats-pads/?filter_material=wool-felt",
+        "https://ecodesk.online/categories/desk-mats-pads/?sort=price_asc",
+        "https://ecodesk.online/categories/desk-mats-pads/?sort=price_desc"
+      ],
+      [
+        "https://ecodesk.online/categories/desk-organization/",
+        "https://ecodesk.online/categories/desk-organization/?filter_material=bamboo",
+        "https://ecodesk.online/categories/desk-organization/?filter_material=recycled-felt",
+        "https://ecodesk.online/categories/desk-organization/?filter_material=wheat-straw",
+        "https://ecodesk.online/categories/desk-organization/?sort=price_asc",
+        "https://ecodesk.online/categories/desk-organization/?sort=price_desc"
+      ],
+      [
+        "https://ecodesk.online/categories/eco-stationery/",
+        "https://ecodesk.online/categories/eco-stationery/?filter_material=coconut-shell",
+        "https://ecodesk.online/categories/eco-stationery/?filter_material=paper-seed",
+        "https://ecodesk.online/categories/eco-stationery/?filter_material=recycled-paper",
+        "https://ecodesk.online/categories/eco-stationery/?sort=price_asc",
+        "https://ecodesk.online/categories/eco-stationery/?sort=price_desc"
+      ]
+    ],
+    "rows": [
+      {
+        "url": "https://ecodesk.online/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 0
+      },
+      {
+        "url": "https://ecodesk.online/catalogue/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/categories/desk-mats-pads/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/categories/desk-mats-pads/?filter_material=cork",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 2
+      },
+      {
+        "url": "https://ecodesk.online/categories/desk-mats-pads/?filter_material=wool-felt",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 2
+      },
+      {
+        "url": "https://ecodesk.online/categories/desk-mats-pads/?sort=price_asc",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 2
+      },
+      {
+        "url": "https://ecodesk.online/categories/desk-mats-pads/?sort=price_desc",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 2
+      },
+      {
+        "url": "https://ecodesk.online/categories/desk-organization/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/categories/desk-organization/?filter_material=bamboo",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 2
+      },
+      {
+        "url": "https://ecodesk.online/categories/desk-organization/?filter_material=recycled-felt",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 2
+      },
+      {
+        "url": "https://ecodesk.online/categories/desk-organization/?filter_material=wheat-straw",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 2
+      },
+      {
+        "url": "https://ecodesk.online/categories/desk-organization/?sort=price_asc",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 2
+      },
+      {
+        "url": "https://ecodesk.online/categories/desk-organization/?sort=price_desc",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 2
+      },
+      {
+        "url": "https://ecodesk.online/categories/eco-stationery/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/categories/eco-stationery/?filter_material=coconut-shell",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 2
+      },
+      {
+        "url": "https://ecodesk.online/categories/eco-stationery/?filter_material=paper-seed",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 2
+      },
+      {
+        "url": "https://ecodesk.online/categories/eco-stationery/?filter_material=recycled-paper",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 2
+      },
+      {
+        "url": "https://ecodesk.online/categories/eco-stationery/?sort=price_asc",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 2
+      },
+      {
+        "url": "https://ecodesk.online/categories/eco-stationery/?sort=price_desc",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 2
+      },
+      {
+        "url": "https://ecodesk.online/guides/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/guides/eco-friendly-notebooks-for-college-students/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/bamboo-cable-management-box/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/bamboo-multi-tier-organizer/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/coconut-shell-desk-bowl/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/cork-mouse-pad/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 2
+      },
+      {
+        "url": "https://ecodesk.online/products/cork-wrist-rest/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/natural-cork-desk-mat/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/plantable-seed-ink-pens/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/recycled-felt-desk-tray/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 2
+      },
+      {
+        "url": "https://ecodesk.online/products/recycled-kraft-sticky-notes/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/recycled-paper-a5-notebook/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/recycled-wool-felt-desk-pad/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/wheat-straw-pen-stand/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/project/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/sustainability/",
+        "status": 200,
+        "indexable": true,
+        "reason": "no controls applied",
+        "depth": 1
+      }
+    ]
+  },
+  "after": {
+    "crawled": 22,
+    "indexable": 20,
+    "blocked": {
+      "https://ecodesk.online/categories/desk-organization/?filter_material=bamboo": "/*?*material=",
+      "https://ecodesk.online/categories/desk-organization/?filter_material=wheat-straw": "/*?*material=",
+      "https://ecodesk.online/categories/desk-organization/?filter_material=recycled-felt": "/*?*material=",
+      "https://ecodesk.online/categories/desk-organization/?sort=price_asc": "/*?*sort=",
+      "https://ecodesk.online/categories/desk-organization/?sort=price_desc": "/*?*sort=",
+      "https://ecodesk.online/categories/desk-mats-pads/?filter_material=cork": "/*?*material=",
+      "https://ecodesk.online/categories/desk-mats-pads/?filter_material=wool-felt": "/*?*material=",
+      "https://ecodesk.online/categories/desk-mats-pads/?sort=price_asc": "/*?*sort=",
+      "https://ecodesk.online/categories/desk-mats-pads/?sort=price_desc": "/*?*sort=",
+      "https://ecodesk.online/categories/eco-stationery/?filter_material=recycled-paper": "/*?*material=",
+      "https://ecodesk.online/categories/eco-stationery/?filter_material=paper-seed": "/*?*material=",
+      "https://ecodesk.online/categories/eco-stationery/?filter_material=coconut-shell": "/*?*material=",
+      "https://ecodesk.online/categories/eco-stationery/?sort=price_asc": "/*?*sort=",
+      "https://ecodesk.online/categories/eco-stationery/?sort=price_desc": "/*?*sort="
+    },
+    "duplicate_groups": [],
+    "rows": [
+      {
+        "url": "https://ecodesk.online/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 0
+      },
+      {
+        "url": "https://ecodesk.online/catalogue/",
+        "status": 200,
+        "indexable": false,
+        "reason": "meta robots noindex",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/categories/desk-mats-pads/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/categories/desk-organization/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/categories/eco-stationery/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/guides/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/guides/eco-friendly-notebooks-for-college-students/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/bamboo-cable-management-box/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/bamboo-multi-tier-organizer/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/coconut-shell-desk-bowl/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/cork-mouse-pad/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 2
+      },
+      {
+        "url": "https://ecodesk.online/products/cork-wrist-rest/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/natural-cork-desk-mat/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/plantable-seed-ink-pens/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/recycled-felt-desk-tray/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 2
+      },
+      {
+        "url": "https://ecodesk.online/products/recycled-kraft-sticky-notes/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/recycled-paper-a5-notebook/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/recycled-wool-felt-desk-pad/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/products/wheat-straw-pen-stand/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/project/",
+        "status": 200,
+        "indexable": false,
+        "reason": "meta robots noindex",
+        "depth": 1
+      },
+      {
+        "url": "https://ecodesk.online/sustainability/",
+        "status": 200,
+        "indexable": true,
+        "reason": "indexable",
+        "depth": 1
+      }
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://ecodesk.online/",
+      "title": "EcoDesk | Sustainable Desk Accessories & Workspace",
+      "title_len": 50,
+      "meta_len": 159,
+      "h1": "Sustainable desk accessories, made from honest materials",
+      "words": 716,
+      "depth": 0,
+      "schema": "Organization, WebSite",
+      "inbound": 21,
+      "keyword": "sustainable desk accessories",
+      "kw_title": true,
+      "kw_h1": true,
+      "kw_meta": false,
+      "kw_count": 1,
+      "kw_density": 0.42,
+      "flesch": 60.5,
+      "internal_links_main": 17,
+      "outbound_links": 0,
+      "kb": 24.4,
+      "h2": 6,
+      "h3": 16
+    },
+    {
+      "url": "https://ecodesk.online/guides/",
+      "title": "Sustainable Desk Buying Guides | EcoDesk",
+      "title_len": 40,
+      "meta_len": 127,
+      "h1": "Sustainable Desk Buying Guides",
+      "words": 163,
+      "depth": 1,
+      "schema": "BreadcrumbList",
+      "inbound": 21,
+      "keyword": "",
+      "kw_title": null,
+      "kw_h1": null,
+      "kw_meta": null,
+      "kw_count": 0,
+      "kw_density": 0,
+      "flesch": 44.0,
+      "internal_links_main": 6,
+      "outbound_links": 0,
+      "kb": 8.1,
+      "h2": 2,
+      "h3": 0
+    },
+    {
+      "url": "https://ecodesk.online/categories/desk-organization/",
+      "title": "Eco-Friendly Desk Organizers & Bamboo Storage | EcoDesk",
+      "title_len": 55,
+      "meta_len": 144,
+      "h1": "Eco-Friendly Desk Organizers & Storage",
+      "words": 534,
+      "depth": 1,
+      "schema": "BreadcrumbList, CollectionPage",
+      "inbound": 21,
+      "keyword": "eco friendly desk organizer",
+      "kw_title": true,
+      "kw_h1": true,
+      "kw_meta": false,
+      "kw_count": 3,
+      "kw_density": 2.25,
+      "flesch": 59.4,
+      "internal_links_main": 13,
+      "outbound_links": 0,
+      "kb": 16.0,
+      "h2": 5,
+      "h3": 4
+    },
+    {
+      "url": "https://ecodesk.online/categories/desk-mats-pads/",
+      "title": "Natural Cork Desk Mats & Eco Desk Pads | EcoDesk",
+      "title_len": 48,
+      "meta_len": 145,
+      "h1": "Natural Cork Desk Mats & Surface Protection",
+      "words": 573,
+      "depth": 1,
+      "schema": "BreadcrumbList, CollectionPage",
+      "inbound": 21,
+      "keyword": "natural cork desk mat",
+      "kw_title": true,
+      "kw_h1": true,
+      "kw_meta": true,
+      "kw_count": 4,
+      "kw_density": 2.79,
+      "flesch": 65.9,
+      "internal_links_main": 12,
+      "outbound_links": 0,
+      "kb": 15.7,
+      "h2": 6,
+      "h3": 4
+    },
+    {
+      "url": "https://ecodesk.online/categories/eco-stationery/",
+      "title": "Sustainable Stationery Sets & Recycled Paper | EcoDesk",
+      "title_len": 54,
+      "meta_len": 154,
+      "h1": "Sustainable Stationery & Zero-Waste Supplies",
+      "words": 471,
+      "depth": 1,
+      "schema": "BreadcrumbList, CollectionPage",
+      "inbound": 21,
+      "keyword": "eco friendly stationery set",
+      "kw_title": false,
+      "kw_h1": false,
+      "kw_meta": false,
+      "kw_count": 2,
+      "kw_density": 1.7,
+      "flesch": 60.7,
+      "internal_links_main": 13,
+      "outbound_links": 0,
+      "kb": 15.6,
+      "h2": 5,
+      "h3": 4
+    },
+    {
+      "url": "https://ecodesk.online/sustainability/",
+      "title": "Our Sustainability Standards | Zero Waste Approach | EcoDesk",
+      "title_len": 60,
+      "meta_len": 155,
+      "h1": "Sustainability Philosophy & Materials",
+      "words": 315,
+      "depth": 1,
+      "schema": "AboutPage, BreadcrumbList, Organization",
+      "inbound": 21,
+      "keyword": "sustainable desk accessories brands",
+      "kw_title": false,
+      "kw_h1": false,
+      "kw_meta": false,
+      "kw_count": 0,
+      "kw_density": 0.0,
+      "flesch": 37.0,
+      "internal_links_main": 4,
+      "outbound_links": 0,
+      "kb": 8.9,
+      "h2": 6,
+      "h3": 0
+    },
+    {
+      "url": "https://ecodesk.online/products/bamboo-multi-tier-organizer/",
+      "title": "Bamboo Desk Organizer with Drawers | EcoDesk",
+      "title_len": 44,
+      "meta_len": 150,
+      "h1": "Bamboo Multi-Tier Desk Organizer with Drawers",
+      "words": 565,
+      "depth": 1,
+      "schema": "BreadcrumbList, Organization, Product",
+      "inbound": 11,
+      "keyword": "bamboo desk organizer",
+      "kw_title": true,
+      "kw_h1": true,
+      "kw_meta": true,
+      "kw_count": 0,
+      "kw_density": 0.0,
+      "flesch": 59.6,
+      "internal_links_main": 6,
+      "outbound_links": 0,
+      "kb": 17.7,
+      "h2": 7,
+      "h3": 4
+    },
+    {
+      "url": "https://ecodesk.online/products/bamboo-cable-management-box/",
+      "title": "Bamboo Cable Management Box | Hide Power Strips | EcoDesk",
+      "title_len": 57,
+      "meta_len": 143,
+      "h1": "Solid Bamboo Cable Management Box",
+      "words": 497,
+      "depth": 1,
+      "schema": "BreadcrumbList, Organization, Product",
+      "inbound": 5,
+      "keyword": "bamboo cable management box",
+      "kw_title": true,
+      "kw_h1": true,
+      "kw_meta": true,
+      "kw_count": 2,
+      "kw_density": 1.61,
+      "flesch": 67.6,
+      "internal_links_main": 6,
+      "outbound_links": 0,
+      "kb": 17.3,
+      "h2": 7,
+      "h3": 4
+    },
+    {
+      "url": "https://ecodesk.online/products/natural-cork-desk-mat/",
+      "title": "Cork Desk Pad: Large Dual-Sided Natural Cork Mat | EcoDesk",
+      "title_len": 58,
+      "meta_len": 158,
+      "h1": "Large Dual-Sided Natural Cork Desk Mat",
+      "words": 537,
+      "depth": 1,
+      "schema": "BreadcrumbList, Organization, Product",
+      "inbound": 12,
+      "keyword": "cork desk pad",
+      "kw_title": true,
+      "kw_h1": false,
+      "kw_meta": true,
+      "kw_count": 1,
+      "kw_density": 0.56,
+      "flesch": 65.2,
+      "internal_links_main": 6,
+      "outbound_links": 0,
+      "kb": 17.3,
+      "h2": 7,
+      "h3": 4
+    },
+    {
+      "url": "https://ecodesk.online/products/cork-wrist-rest/",
+      "title": "Cork Wrist Rest for Keyboard | Natural Cork Bar | EcoDesk",
+      "title_len": 57,
+      "meta_len": 130,
+      "h1": "Natural Cork Keyboard Wrist Rest",
+      "words": 437,
+      "depth": 1,
+      "schema": "BreadcrumbList, Organization, Product",
+      "inbound": 5,
+      "keyword": "cork wrist rest",
+      "kw_title": true,
+      "kw_h1": true,
+      "kw_meta": true,
+      "kw_count": 0,
+      "kw_density": 0.0,
+      "flesch": 71.9,
+      "internal_links_main": 6,
+      "outbound_links": 0,
+      "kb": 16.4,
+      "h2": 7,
+      "h3": 4
+    },
+    {
+      "url": "https://ecodesk.online/products/recycled-paper-a5-notebook/",
+      "title": "Recycled Paper Notebook A5 | Kraft Hardcover | EcoDesk",
+      "title_len": 54,
+      "meta_len": 145,
+      "h1": "Recycled Paper Hardcover Notebook A5",
+      "words": 493,
+      "depth": 1,
+      "schema": "BreadcrumbList, Organization, Product",
+      "inbound": 10,
+      "keyword": "recycled paper notebook a5",
+      "kw_title": true,
+      "kw_h1": true,
+      "kw_meta": true,
+      "kw_count": 0,
+      "kw_density": 0.0,
+      "flesch": 61.3,
+      "internal_links_main": 6,
+      "outbound_links": 0,
+      "kb": 17.4,
+      "h2": 7,
+      "h3": 4
+    },
+    {
+      "url": "https://ecodesk.online/products/plantable-seed-ink-pens/",
+      "title": "Plantable Seed Pens (Pack of 5) | Eco Pens | EcoDesk",
+      "title_len": 52,
+      "meta_len": 156,
+      "h1": "Plantable Seed Ink Pens: 5 Pack",
+      "words": 517,
+      "depth": 1,
+      "schema": "BreadcrumbList, Organization, Product",
+      "inbound": 8,
+      "keyword": "plantable seed pens 5 pack",
+      "kw_title": true,
+      "kw_h1": true,
+      "kw_meta": true,
+      "kw_count": 0,
+      "kw_density": 0.0,
+      "flesch": 62.0,
+      "internal_links_main": 6,
+      "outbound_links": 0,
+      "kb": 17.2,
+      "h2": 7,
+      "h3": 4
+    },
+    {
+      "url": "https://ecodesk.online/products/recycled-kraft-sticky-notes/",
+      "title": "Recycled Sticky Notes | Kraft Paper, 400 Sheets | EcoDesk",
+      "title_len": 57,
+      "meta_len": 121,
+      "h1": "Recycled Kraft Sticky Notes (400 Sheets)",
+      "words": 411,
+      "depth": 1,
+      "schema": "BreadcrumbList, Organization, Product",
+      "inbound": 5,
+      "keyword": "recycled sticky notes",
+      "kw_title": true,
+      "kw_h1": true,
+      "kw_meta": true,
+      "kw_count": 0,
+      "kw_density": 0.0,
+      "flesch": 58.5,
+      "internal_links_main": 6,
+      "outbound_links": 0,
+      "kb": 16.5,
+      "h2": 7,
+      "h3": 4
+    },
+    {
+      "url": "https://ecodesk.online/products/wheat-straw-pen-stand/",
+      "title": "Biodegradable Pen Holder | Wheat Straw Pen Stand | EcoDesk",
+      "title_len": 58,
+      "meta_len": 156,
+      "h1": "Biodegradable Wheat Straw Pen Stand",
+      "words": 526,
+      "depth": 1,
+      "schema": "BreadcrumbList, Organization, Product",
+      "inbound": 9,
+      "keyword": "biodegradable pen holder",
+      "kw_title": true,
+      "kw_h1": false,
+      "kw_meta": true,
+      "kw_count": 0,
+      "kw_density": 0.0,
+      "flesch": 62.8,
+      "internal_links_main": 6,
+      "outbound_links": 0,
+      "kb": 17.5,
+      "h2": 7,
+      "h3": 4
+    },
+    {
+      "url": "https://ecodesk.online/products/recycled-wool-felt-desk-pad/",
+      "title": "Wool Felt Desk Pad | Recycled Wool, Stitched Edges | EcoDesk",
+      "title_len": 60,
+      "meta_len": 141,
+      "h1": "Recycled Wool Felt Desk Pad with Stitched Edges",
+      "words": 481,
+      "depth": 1,
+      "schema": "BreadcrumbList, Organization, Product",
+      "inbound": 5,
+      "keyword": "wool felt desk pad",
+      "kw_title": true,
+      "kw_h1": true,
+      "kw_meta": true,
+      "kw_count": 2,
+      "kw_density": 1.66,
+      "flesch": 65.0,
+      "internal_links_main": 6,
+      "outbound_links": 0,
+      "kb": 16.9,
+      "h2": 7,
+      "h3": 4
+    },
+    {
+      "url": "https://ecodesk.online/products/coconut-shell-desk-bowl/",
+      "title": "Coconut Shell Bowl for Desk | Clip & Pin Dish | EcoDesk",
+      "title_len": 55,
+      "meta_len": 152,
+      "h1": "Coconut Shell Desk Bowl & Clip Dish",
+      "words": 432,
+      "depth": 1,
+      "schema": "BreadcrumbList, Organization, Product",
+      "inbound": 4,
+      "keyword": "coconut shell bowl for desk",
+      "kw_title": true,
+      "kw_h1": true,
+      "kw_meta": true,
+      "kw_count": 0,
+      "kw_density": 0.0,
+      "flesch": 61.6,
+      "internal_links_main": 6,
+      "outbound_links": 0,
+      "kb": 16.5,
+      "h2": 7,
+      "h3": 4
+    },
+    {
+      "url": "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+      "title": "Bamboo vs Cork Desk Organizers: Material Guide | EcoDesk",
+      "title_len": 56,
+      "meta_len": 152,
+      "h1": "Bamboo vs Cork vs Recycled Plastic: Which Desk Material Fits?",
+      "words": 480,
+      "depth": 1,
+      "schema": "Article, BreadcrumbList, Organization",
+      "inbound": 21,
+      "keyword": "bamboo vs cork desk organizer",
+      "kw_title": true,
+      "kw_h1": false,
+      "kw_meta": false,
+      "kw_count": 0,
+      "kw_density": 0.0,
+      "flesch": 59.9,
+      "internal_links_main": 5,
+      "outbound_links": 0,
+      "kb": 11.6,
+      "h2": 6,
+      "h3": 0
+    },
+    {
+      "url": "https://ecodesk.online/guides/eco-friendly-notebooks-for-college-students/",
+      "title": "Best Eco-Friendly Notebooks for College Students | EcoDesk",
+      "title_len": 58,
+      "meta_len": 157,
+      "h1": "How to Choose Eco-Friendly Notebooks for College",
+      "words": 318,
+      "depth": 1,
+      "schema": "Article, BreadcrumbList, Organization",
+      "inbound": 21,
+      "keyword": "eco-friendly notebooks for college students",
+      "kw_title": true,
+      "kw_h1": false,
+      "kw_meta": true,
+      "kw_count": 0,
+      "kw_density": 0.0,
+      "flesch": 59.6,
+      "internal_links_main": 5,
+      "outbound_links": 0,
+      "kb": 10.2,
+      "h2": 6,
+      "h3": 0
+    },
+    {
+      "url": "https://ecodesk.online/products/recycled-felt-desk-tray/",
+      "title": "Recycled Felt Desk Tray | Minimalist Valet Tray | EcoDesk",
+      "title_len": 57,
+      "meta_len": 141,
+      "h1": "Recycled Felt Desktop Valet Tray",
+      "words": 481,
+      "depth": 2,
+      "schema": "BreadcrumbList, Organization, Product",
+      "inbound": 7,
+      "keyword": "recycled felt desk tray",
+      "kw_title": true,
+      "kw_h1": false,
+      "kw_meta": true,
+      "kw_count": 0,
+      "kw_density": 0.0,
+      "flesch": 62.5,
+      "internal_links_main": 6,
+      "outbound_links": 0,
+      "kb": 17.0,
+      "h2": 7,
+      "h3": 4
+    },
+    {
+      "url": "https://ecodesk.online/products/cork-mouse-pad/",
+      "title": "Cork Mouse Pad | Natural, Rubber-Free | EcoDesk",
+      "title_len": 47,
+      "meta_len": 132,
+      "h1": "Natural Cork Mouse Pad",
+      "words": 457,
+      "depth": 2,
+      "schema": "BreadcrumbList, Organization, Product",
+      "inbound": 5,
+      "keyword": "cork mouse pad",
+      "kw_title": true,
+      "kw_h1": true,
+      "kw_meta": true,
+      "kw_count": 2,
+      "kw_density": 1.31,
+      "flesch": 69.2,
+      "internal_links_main": 6,
+      "outbound_links": 0,
+      "kb": 16.5,
+      "h2": 7,
+      "h3": 4
+    }
+  ],
+  "schema": [
+    {
+      "url": "https://ecodesk.online/products/bamboo-multi-tier-organizer/",
+      "type": "Product",
+      "name": "Bamboo Multi-Tier Desk Organizer with Drawers",
+      "sku": "ECO-DSK-001",
+      "offer": "Offer",
+      "price": "1899",
+      "availability": "InStock"
+    },
+    {
+      "url": "https://ecodesk.online/products/bamboo-cable-management-box/",
+      "type": "Product",
+      "name": "Solid Bamboo Cable Management Box",
+      "sku": "ECO-DSK-004",
+      "offer": "Offer",
+      "price": "1299",
+      "availability": "InStock"
+    },
+    {
+      "url": "https://ecodesk.online/products/natural-cork-desk-mat/",
+      "type": "Product",
+      "name": "Large Dual-Sided Natural Cork Desk Mat",
+      "sku": "ECO-MAT-001",
+      "offer": "AggregateOffer",
+      "price": "999",
+      "availability": "InStock"
+    },
+    {
+      "url": "https://ecodesk.online/products/cork-wrist-rest/",
+      "type": "Product",
+      "name": "Natural Cork Keyboard Wrist Rest",
+      "sku": "ECO-MAT-004",
+      "offer": "AggregateOffer",
+      "price": "549",
+      "availability": "InStock"
+    },
+    {
+      "url": "https://ecodesk.online/products/recycled-paper-a5-notebook/",
+      "type": "Product",
+      "name": "Recycled Paper Hardcover Notebook A5",
+      "sku": "ECO-STN-001",
+      "offer": "Offer",
+      "price": "299",
+      "availability": "InStock"
+    },
+    {
+      "url": "https://ecodesk.online/products/plantable-seed-ink-pens/",
+      "type": "Product",
+      "name": "Plantable Seed Ink Pens: 5 Pack",
+      "sku": "ECO-STN-002",
+      "offer": "Offer",
+      "price": "249",
+      "availability": "OutOfStock"
+    },
+    {
+      "url": "https://ecodesk.online/products/recycled-kraft-sticky-notes/",
+      "type": "Product",
+      "name": "Recycled Kraft Sticky Notes (400 Sheets)",
+      "sku": "ECO-STN-003",
+      "offer": "Offer",
+      "price": "199",
+      "availability": "InStock"
+    },
+    {
+      "url": "https://ecodesk.online/products/wheat-straw-pen-stand/",
+      "type": "Product",
+      "name": "Biodegradable Wheat Straw Pen Stand",
+      "sku": "ECO-DSK-002",
+      "offer": "Offer",
+      "price": "349",
+      "availability": "InStock"
+    },
+    {
+      "url": "https://ecodesk.online/products/recycled-wool-felt-desk-pad/",
+      "type": "Product",
+      "name": "Recycled Wool Felt Desk Pad with Stitched Edges",
+      "sku": "ECO-MAT-002",
+      "offer": "AggregateOffer",
+      "price": "1599",
+      "availability": "InStock"
+    },
+    {
+      "url": "https://ecodesk.online/products/coconut-shell-desk-bowl/",
+      "type": "Product",
+      "name": "Coconut Shell Desk Bowl & Clip Dish",
+      "sku": "ECO-STN-004",
+      "offer": "Offer",
+      "price": "449",
+      "availability": "InStock"
+    },
+    {
+      "url": "https://ecodesk.online/products/recycled-felt-desk-tray/",
+      "type": "Product",
+      "name": "Recycled Felt Desktop Valet Tray",
+      "sku": "ECO-DSK-003",
+      "offer": "Offer",
+      "price": "599",
+      "availability": "InStock"
+    },
+    {
+      "url": "https://ecodesk.online/products/cork-mouse-pad/",
+      "type": "Product",
+      "name": "Natural Cork Mouse Pad",
+      "sku": "ECO-MAT-003",
+      "offer": "Offer",
+      "price": "399",
+      "availability": "InStock"
+    }
+  ],
+  "outbound": [],
+  "outbound_check": null,
+  "redirects": [],
+  "ga4_pages": 0,
+  "robots_probes": [
+    {
+      "type": "Sort",
+      "url": "/categories/desk-organization/?sort=price_asc",
+      "robots": "blocked by `/*?*sort=`"
+    },
+    {
+      "type": "Sort (orderby)",
+      "url": "/categories/desk-organization/?orderby=popularity",
+      "robots": "blocked by `/*?*orderby=`"
+    },
+    {
+      "type": "Material filter",
+      "url": "/categories/desk-organization/?filter_material=bamboo",
+      "robots": "blocked by `/*?*material=`"
+    },
+    {
+      "type": "Colour filter",
+      "url": "/categories/desk-mats-pads/?filter_color=natural",
+      "robots": "blocked by `/*?*filter_`"
+    },
+    {
+      "type": "Internal search",
+      "url": "/catalogue/?s=bamboo+tray",
+      "robots": "blocked by `/*?s=`"
+    },
+    {
+      "type": "WordPress search",
+      "url": "/?s=cork&post_type=product",
+      "robots": "blocked by `/*?s=`"
+    },
+    {
+      "type": "Search, 2nd param",
+      "url": "/catalogue/?page=1&s=cork",
+      "robots": "blocked by `/*&s=`"
+    },
+    {
+      "type": "Product variant",
+      "url": "/products/natural-cork-desk-mat/?size=medium",
+      "robots": "allowed"
+    },
+    {
+      "type": "Pagination",
+      "url": "/categories/desk-organization/page/2/",
+      "robots": "allowed"
+    },
+    {
+      "type": "Clean category",
+      "url": "/categories/desk-organization/",
+      "robots": "allowed"
+    },
+    {
+      "type": "Clean product",
+      "url": "/products/recycled-paper-a5-notebook/",
+      "robots": "allowed"
+    },
+    {
+      "type": "Cart (not built)",
+      "url": "/cart/",
+      "robots": "blocked by `/cart/`"
+    }
+  ],
+  "issues": [
+    {
+      "severity": "info",
+      "category": "On-page",
+      "url": "https://ecodesk.online/",
+      "message": "Focus keyword 'sustainable desk accessories' not in meta description"
+    },
+    {
+      "severity": "warning",
+      "category": "Social",
+      "url": "https://ecodesk.online/guides/",
+      "message": "Missing Open Graph tag og:image"
+    },
+    {
+      "severity": "warning",
+      "category": "Content",
+      "url": "https://ecodesk.online/guides/",
+      "message": "Thin content: 163 words in <main>"
+    },
+    {
+      "severity": "warning",
+      "category": "On-page",
+      "url": "https://ecodesk.online/categories/desk-organization/",
+      "message": "Heading level skipped: H1 -> H3 ('Bamboo Multi-Tier Desk Organizer with Drawers')"
+    },
+    {
+      "severity": "info",
+      "category": "On-page",
+      "url": "https://ecodesk.online/categories/desk-organization/",
+      "message": "Focus keyword 'eco friendly desk organizer' not in meta description"
+    },
+    {
+      "severity": "warning",
+      "category": "On-page",
+      "url": "https://ecodesk.online/categories/desk-mats-pads/",
+      "message": "Heading level skipped: H1 -> H3 ('Large Dual-Sided Natural Cork Desk Mat')"
+    },
+    {
+      "severity": "warning",
+      "category": "On-page",
+      "url": "https://ecodesk.online/categories/eco-stationery/",
+      "message": "Heading level skipped: H1 -> H3 ('Recycled Paper Hardcover Notebook A5')"
+    },
+    {
+      "severity": "warning",
+      "category": "On-page",
+      "url": "https://ecodesk.online/categories/eco-stationery/",
+      "message": "Focus keyword 'eco friendly stationery set' not in <title>"
+    },
+    {
+      "severity": "warning",
+      "category": "On-page",
+      "url": "https://ecodesk.online/categories/eco-stationery/",
+      "message": "Focus keyword 'eco friendly stationery set' not in H1"
+    },
+    {
+      "severity": "info",
+      "category": "On-page",
+      "url": "https://ecodesk.online/categories/eco-stationery/",
+      "message": "Focus keyword 'eco friendly stationery set' not in meta description"
+    },
+    {
+      "severity": "warning",
+      "category": "Social",
+      "url": "https://ecodesk.online/sustainability/",
+      "message": "Missing Open Graph tag og:image"
+    },
+    {
+      "severity": "warning",
+      "category": "On-page",
+      "url": "https://ecodesk.online/sustainability/",
+      "message": "Focus keyword 'sustainable desk accessories brands' not in <title>"
+    },
+    {
+      "severity": "warning",
+      "category": "On-page",
+      "url": "https://ecodesk.online/sustainability/",
+      "message": "Focus keyword 'sustainable desk accessories brands' not in H1"
+    },
+    {
+      "severity": "info",
+      "category": "On-page",
+      "url": "https://ecodesk.online/sustainability/",
+      "message": "Focus keyword 'sustainable desk accessories brands' not in meta description"
+    },
+    {
+      "severity": "warning",
+      "category": "Content",
+      "url": "https://ecodesk.online/sustainability/",
+      "message": "Focus keyword 'sustainable desk accessories brands' never appears in the page body"
+    },
+    {
+      "severity": "info",
+      "category": "Structured data",
+      "url": "https://ecodesk.online/products/bamboo-multi-tier-organizer/",
+      "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
+    },
+    {
+      "severity": "warning",
+      "category": "Content",
+      "url": "https://ecodesk.online/products/bamboo-multi-tier-organizer/",
+      "message": "Focus keyword 'bamboo desk organizer' never appears in the page body"
+    },
+    {
+      "severity": "info",
+      "category": "Structured data",
+      "url": "https://ecodesk.online/products/bamboo-cable-management-box/",
+      "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
+    },
+    {
+      "severity": "info",
+      "category": "Structured data",
+      "url": "https://ecodesk.online/products/natural-cork-desk-mat/",
+      "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
+    },
+    {
+      "severity": "warning",
+      "category": "On-page",
+      "url": "https://ecodesk.online/products/natural-cork-desk-mat/",
+      "message": "Focus keyword 'cork desk pad' not in H1"
+    },
+    {
+      "severity": "info",
+      "category": "Structured data",
+      "url": "https://ecodesk.online/products/cork-wrist-rest/",
+      "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
+    },
+    {
+      "severity": "warning",
+      "category": "Content",
+      "url": "https://ecodesk.online/products/cork-wrist-rest/",
+      "message": "Focus keyword 'cork wrist rest' never appears in the page body"
+    },
+    {
+      "severity": "info",
+      "category": "Structured data",
+      "url": "https://ecodesk.online/products/recycled-paper-a5-notebook/",
+      "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
+    },
+    {
+      "severity": "warning",
+      "category": "Content",
+      "url": "https://ecodesk.online/products/recycled-paper-a5-notebook/",
+      "message": "Focus keyword 'recycled paper notebook a5' never appears in the page body"
+    },
+    {
+      "severity": "info",
+      "category": "Structured data",
+      "url": "https://ecodesk.online/products/plantable-seed-ink-pens/",
+      "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
+    },
+    {
+      "severity": "warning",
+      "category": "Content",
+      "url": "https://ecodesk.online/products/plantable-seed-ink-pens/",
+      "message": "Focus keyword 'plantable seed pens 5 pack' never appears in the page body"
+    },
+    {
+      "severity": "info",
+      "category": "Structured data",
+      "url": "https://ecodesk.online/products/recycled-kraft-sticky-notes/",
+      "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
+    },
+    {
+      "severity": "warning",
+      "category": "Content",
+      "url": "https://ecodesk.online/products/recycled-kraft-sticky-notes/",
+      "message": "Focus keyword 'recycled sticky notes' never appears in the page body"
+    },
+    {
+      "severity": "info",
+      "category": "Structured data",
+      "url": "https://ecodesk.online/products/wheat-straw-pen-stand/",
+      "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
+    },
+    {
+      "severity": "warning",
+      "category": "On-page",
+      "url": "https://ecodesk.online/products/wheat-straw-pen-stand/",
+      "message": "Focus keyword 'biodegradable pen holder' not in H1"
+    },
+    {
+      "severity": "warning",
+      "category": "Content",
+      "url": "https://ecodesk.online/products/wheat-straw-pen-stand/",
+      "message": "Focus keyword 'biodegradable pen holder' never appears in the page body"
+    },
+    {
+      "severity": "info",
+      "category": "Structured data",
+      "url": "https://ecodesk.online/products/recycled-wool-felt-desk-pad/",
+      "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
+    },
+    {
+      "severity": "info",
+      "category": "Structured data",
+      "url": "https://ecodesk.online/products/coconut-shell-desk-bowl/",
+      "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
+    },
+    {
+      "severity": "warning",
+      "category": "Content",
+      "url": "https://ecodesk.online/products/coconut-shell-desk-bowl/",
+      "message": "Focus keyword 'coconut shell bowl for desk' never appears in the page body"
+    },
+    {
+      "severity": "warning",
+      "category": "Content",
+      "url": "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+      "message": "Article is short for an in-depth guide: 480 words (aim for 600+)"
+    },
+    {
+      "severity": "warning",
+      "category": "On-page",
+      "url": "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+      "message": "Focus keyword 'bamboo vs cork desk organizer' not in H1"
+    },
+    {
+      "severity": "info",
+      "category": "On-page",
+      "url": "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+      "message": "Focus keyword 'bamboo vs cork desk organizer' not in meta description"
+    },
+    {
+      "severity": "warning",
+      "category": "Content",
+      "url": "https://ecodesk.online/guides/bamboo-vs-cork-desk-materials/",
+      "message": "Focus keyword 'bamboo vs cork desk organizer' never appears in the page body"
+    },
+    {
+      "severity": "warning",
+      "category": "Content",
+      "url": "https://ecodesk.online/guides/eco-friendly-notebooks-for-college-students/",
+      "message": "Article is short for an in-depth guide: 318 words (aim for 600+)"
+    },
+    {
+      "severity": "warning",
+      "category": "On-page",
+      "url": "https://ecodesk.online/guides/eco-friendly-notebooks-for-college-students/",
+      "message": "Focus keyword 'eco-friendly notebooks for college students' not in H1"
+    },
+    {
+      "severity": "warning",
+      "category": "Content",
+      "url": "https://ecodesk.online/guides/eco-friendly-notebooks-for-college-students/",
+      "message": "Focus keyword 'eco-friendly notebooks for college students' never appears in the page body"
+    },
+    {
+      "severity": "info",
+      "category": "Structured data",
+      "url": "https://ecodesk.online/products/recycled-felt-desk-tray/",
+      "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
+    },
+    {
+      "severity": "warning",
+      "category": "On-page",
+      "url": "https://ecodesk.online/products/recycled-felt-desk-tray/",
+      "message": "Focus keyword 'recycled felt desk tray' not in H1"
+    },
+    {
+      "severity": "warning",
+      "category": "Content",
+      "url": "https://ecodesk.online/products/recycled-felt-desk-tray/",
+      "message": "Focus keyword 'recycled felt desk tray' never appears in the page body"
+    },
+    {
+      "severity": "info",
+      "category": "Structured data",
+      "url": "https://ecodesk.online/products/cork-mouse-pad/",
+      "message": "Product has no review/aggregateRating (intentional: no fabricated ratings)"
+    },
+    {
+      "severity": "warning",
+      "category": "Analytics",
+      "url": "https://ecodesk.online/",
+      "message": "No GA4 tag (gtag.js with a G- Measurement ID) found on any page"
+    }
+  ],
+  "counts": {
+    "info": 17,
+    "warning": 29
+  },
+  "by_category": {
+    "Analytics": {
+      "warning": 1
+    },
+    "Content": {
+      "warning": 14
+    },
+    "On-page": {
+      "info": 5,
+      "warning": 12
+    },
+    "Social": {
+      "warning": 2
+    },
+    "Structured data": {
+      "info": 12
+    }
+  }
+}

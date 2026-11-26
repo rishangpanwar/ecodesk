@@ -1,0 +1,46 @@
+{
+  "_help": "Fill the empty values after deploying, then run: python tools/make_report.py. Empty values print an honest 'not yet available' line instead of a number. Never type numbers you did not measure.",
+
+  "facilitator": "Dr. Amit Kumar",
+  "team_id": "",
+  "team_name": "Vibgyor Tech (Group SEO-031)",
+  "submission_date": "26-11-2026",
+  "members": [
+    { "name": "Rishang Panwar", "enrolment": "E23CSEU1594", "role": "Leader", "share": 50 },
+    { "name": "Jenish Mandaliya", "enrolment": "E23CSEU1573", "role": "Member", "share": 50 }
+  ],
+  "contributions": {
+    "1": ["E23CSEU1594", "E23CSEU1573"],
+    "2": ["E23CSEU1594", "E23CSEU1573"],
+    "3": ["E23CSEU1573", "E23CSEU1594"],
+    "4": ["E23CSEU1594", "E23CSEU1573"],
+    "5-6": ["E23CSEU1573", "E23CSEU1594"],
+    "7-8": ["E23CSEU1573", "E23CSEU1594"],
+    "9-10": ["E23CSEU1594", "E23CSEU1573"]
+  },
+
+  "domain": "https://ecodesk.online",
+  "live_url": "",
+  "hosting": "",
+
+  "performance": {
+    "tool": "Lighthouse 12.8.2 (the engine PageSpeed Insights runs), mobile, simulated slow 4G",
+    "date": "26-11-2026",
+    "where": "local static preview (site not yet public)",
+    "before": { "score": 93, "lcp_s": 2.6, "tbt_ms": 0, "cls": 0, "size_mb": 0.15 },
+    "after": { "score": 100, "lcp_s": 1.5, "tbt_ms": 20, "cls": 0, "size_mb": 0.14 }
+  },
+  "pagespeed_live": { "date": "", "before": { "score": "", "lcp_s": "", "inp_or_tbt": "", "cls": "" }, "after": { "score": "", "lcp_s": "", "inp_or_tbt": "", "cls": "" } },
+  "gtmetrix": { "date": "", "before": { "grade": "", "size_mb": "" }, "after": { "grade": "", "size_mb": "" } },
+
+  "rich_results": { "date": "", "types": "", "issues": "" },
+
+  "gsc": {
+    "property": "", "verified_on": "", "sitemap_url": "", "sitemap_status": "", "indexed": "", "not_indexed": "",
+    "date_range": "", "impressions": "", "clicks": "", "ctr": "", "position": "",
+    "queries": []
+  },
+  "gsc_interpretation": "",
+  "ga4": { "measurement_id": "", "realtime": "" },
+  "backup": { "date": "", "size_mb": "", "link": "" }
+}

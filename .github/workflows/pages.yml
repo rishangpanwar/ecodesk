@@ -1,0 +1,41 @@
+# Builds the site, runs the SEO audit and publishes dist/ to GitHub Pages.
+# Repo settings -> Pages -> Source: "GitHub Actions". Set the SITE_URL repository
+# variable to the final address (custom domain recommended so robots.txt sits at the host root).
+name: Build and deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build
+        env:
+          GA4_ID: ${{ vars.GA4_ID }}   # optional repository variable, e.g. G-XXXXXXXXXX
+        run: python tools/build.py --site-url "${{ vars.SITE_URL || 'https://ecodesk.online' }}"
+      - name: SEO audit (fails the build on errors)
+        run: python tools/audit.py --site-url "${{ vars.SITE_URL || 'https://ecodesk.online' }}"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
